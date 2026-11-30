@@ -285,7 +285,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         title: ["One System for People.", "Another for Projects."],
         intro: "Two custom platforms for a contracting business: BDCC HRMS for employee and administrative work, and Bin Delamah PMS for projects, tasks, materials, warehouses and reporting.",
         seo: { title: "Bin Delamah | HR & Project Operations Platforms", description: "Discover BDCC HRMS for employee administration and Bin Delamah PMS for project tracking, materials, warehouses and reporting." },
-        tags: ["HRMS", "PMS", "Smart Reports"],
+        tags: ["HRMS", "PMS", "Operational Reporting"],
         facts: [
           { label: "Services", value: "Custom Business Platforms" },
           { label: "Scale", value: "2,100+ active employees" },
@@ -312,7 +312,7 @@ export const CASE_STUDIES: CaseStudy[] = [
             title: "Two platforms built for contracting workflows",
             text: "BDCC HRMS covers employee and administrative views. Separately, Bin Delamah PMS organizes project summaries, tasks, requests, warehouses, users and reporting in a dedicated operational interface.",
             subs: [
-              { title: "Focused screens for daily work", chip: "THE BUILD", text: "HRMS covers leave, notes and employee indicators. PMS offers project and request views, users and clients, with smart reports that summarize projects and materials, automatic alerts for low stock and overdue follow-ups, and smart search across records." },
+              { title: "Focused screens for daily work", chip: "THE BUILD", text: "HRMS covers leave, notes and employee indicators. PMS offers project and request views, users and clients, with reports that summarize projects and materials, automatic alerts for low stock and overdue follow-ups, and fast search across records." },
             ],
           },
         ],
@@ -330,7 +330,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         title: ["نظام للموظفين،", "وآخر لتشغيل", "المشاريع."],
         intro: "حلّان مخصصان لشركة مقاولات: BDCC HRMS لإدارة شؤون الموظفين والمتابعات الإدارية، ونظام Bin Delamah PMS لمتابعة المشاريع والمهام والمواد والمستودعات والتقارير.",
         seo: { title: "بن دلامة | نظام الموارد البشرية وإدارة المشاريع", description: "نظامان لبيئة المقاولات: BDCC HRMS لشؤون الموظفين وBin Delamah PMS للمشاريع والمهام والمواد والتقارير." },
-        tags: ["HRMS", "PMS", "تقارير ذكية"],
+        tags: ["HRMS", "PMS", "تقارير تشغيلية"],
         facts: [
           { label: "الخدمات", value: "تطوير أنظمة أعمال مخصصة" },
           { label: "الحجم", value: "أكثر من 2,100 موظف نشط" },
@@ -357,7 +357,7 @@ export const CASE_STUDIES: CaseStudy[] = [
             title: "منصتان متخصصتان لبيئة المقاولات",
             text: "يخصص BDCC HRMS واجهاته للموظفين وإجراءات الإدارة، بينما يجمع Bin Delamah PMS متابعة المشاريع والمهام والطلبات والمستودعات والمستخدمين في بيئة تشغيلية منفصلة.",
             subs: [
-              { title: "كل فريق يرى ما يحتاجه", chip: "ما تم بناؤه", text: "تشمل واجهات HRMS الإجازات والملاحظات ومؤشرات الموظفين، ويعرض PMS حالات المشاريع والطلبات وصفحات العملاء والمستخدمين، مع تقارير ذكية تلخّص حالة المشاريع والمواد، وتنبيهات تلقائية لنقص المخزون والمتابعات المتأخرة، وبحث ذكي في السجلات." },
+              { title: "كل فريق يرى ما يحتاجه", chip: "ما تم بناؤه", text: "تشمل واجهات HRMS الإجازات والملاحظات ومؤشرات الموظفين، ويعرض PMS حالات المشاريع والطلبات وصفحات العملاء والمستخدمين، مع تقارير تلخّص حالة المشاريع والمواد، وتنبيهات تلقائية لنقص المخزون والمتابعات المتأخرة، وبحث سريع في السجلات." },
             ],
           },
         ],
