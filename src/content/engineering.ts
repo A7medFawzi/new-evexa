@@ -105,8 +105,8 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
         ],
       },
       {
-        title: "The Mobile Apps",
-        text: "Native iOS and Android apps connected to the same backend as the web platform, built for quick daily ordering on the go.",
+        title: "iOS & Android Applications",
+        text: "iOS & Android applications connected to the same backend as the web platform, built for quick daily ordering on the go.",
         points: [
           "Catalog browsing, cart and checkout",
           "Order placement and delivery tracking",
@@ -126,7 +126,7 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
         points: [
           "Backend: Node.js with Express and TypeScript, PostgreSQL via Supabase, Drizzle ORM",
           "Web dashboard: React with Vite, Tailwind CSS and Redux Toolkit",
-          "Mobile apps: Flutter, with Firebase Cloud Messaging for notifications",
+          "Mobile: cross-platform mobile applications developed with Flutter for iOS and Android, with Firebase Cloud Messaging for notifications",
           "Delivery: Codemagic CI/CD to Google Play and the App Store",
         ],
       },
@@ -325,8 +325,8 @@ export const HOME_ENGINEERING = ["mr-price", "sugarforms", "multiforms-advanced"
 /** Homepage "Engineering Capabilities" section (English only). */
 export const ENGINEERING_HOME = {
   badge: "ENGINEERING CAPABILITIES",
-  title: ["More than AI.", "Built from the ground up."] as [string, string],
-  body: "Behind our AI solutions is a team capable of building complete business platforms, digital products, and applications — with or without AI.",
+  title: ["Strong engineering.", "Complete solutions."] as [string, string],
+  body: "Our engineering team builds the business platforms, digital products, and applications that power modern operations — independently or enhanced with AI.",
   cards: [
     { icon: "platform", title: "Business Platforms", text: "Custom systems for managing operations, customers, teams, and internal workflows." },
     { icon: "commerce", title: "E-commerce Solutions", text: "Connected commerce platforms that bring together ordering, catalogs, customer accounts, and business administration." },

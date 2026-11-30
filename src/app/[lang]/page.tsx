@@ -45,12 +45,14 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <HomeCircle copy={copy.circle} />
       <HomeFeatures copy={copy.features} />
       <HomeServices copy={copy.services} lang={lang} />
-      {/* English: Engineering Capabilities; Arabic keeps its existing section until Arabic copy is approved */}
-      {lang === "en" ? <HomeEngineering /> : <HomeSoftware copy={copy.software} lang={lang} />}
+      {/* Arabic keeps its existing software section here until the Arabic content review */}
+      {lang === "ar" && <HomeSoftware copy={copy.software} lang={lang} />}
       <HomeWork copy={copy.work} lang={lang} />
       <HomeTrust copy={copy.trust} />
       <HomeProduct copy={copy.product} lang={lang} />
       <ApproachSection lang={lang} content={copy.why} id="why" variant="home" badgeIcon={<WhyIcon />} />
+      {/* English: engineering after the AI work and Why EVEXA, before Integrations */}
+      {lang === "en" && <HomeEngineering />}
       <HomeIntegrations copy={copy.integrations} lang={lang} />
       <HomeProcess copy={copy.process} />
       <HomeChallenge copy={copy.challenge} lang={lang} />

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import SectionHeading from "@/components/home/SectionHeading";
 import { ArrowUpRightIcon, BuildIcon } from "@/components/ui/icons";
 import { localizeHref } from "@/config/site";
@@ -14,14 +14,9 @@ import styles from "./EngineeringWork.module.css";
  * with category filters. A project can match several filters; "All Work"
  * is the default.
  */
-export default function EngineeringWork() {
+export default function EngineeringWork({ initial = "all" }: { initial?: EngineeringFilter | "all" }) {
   const copy = ENGINEERING_WORK_COPY;
-  const [filter, setFilter] = useState<EngineeringFilter | "all">("all");
-  // "?filter=saas#engineering-work" (footer links) opens a category
-  useEffect(() => {
-    const wanted = new URLSearchParams(window.location.search).get("filter");
-    if (wanted && ENGINEERING_FILTERS.some((f) => f.key === wanted)) setFilter(wanted as EngineeringFilter);
-  }, []);
+  const [filter, setFilter] = useState<EngineeringFilter | "all">(initial);
   // unverified projects stay off the grid until the owner confirms them
   const shown = ENGINEERING_PROJECTS.filter((p) => p.verified && (filter === "all" || p.filters.includes(filter)));
 

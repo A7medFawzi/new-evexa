@@ -3,7 +3,9 @@ import { PAGE_SEO } from "@/content/seo";
 import { pageMetadata } from "@/lib/seo";
 import BottomBlur from "@/components/layout/BottomBlur";
 import CustomCursor from "@/components/motion/CustomCursor";
+import { Suspense } from "react";
 import EngineeringWork from "@/components/portfolio/EngineeringWork";
+import EngineeringWorkFromUrl from "@/components/portfolio/EngineeringWorkFromUrl";
 import ProjectList from "@/components/portfolio/ProjectList";
 import CtaSection from "@/components/sections/CtaSection";
 import FaqSection from "@/components/sections/FaqSection";
@@ -32,7 +34,12 @@ export default async function PortfolioPage({ params }: { params: Promise<{ lang
         <ProjectList lang={lang} projects={copy.projects} />
       </PageHero>
       {/* Engineering Work: English only until Arabic copy is approved */}
-      {lang === "en" && <EngineeringWork />}
+      {lang === "en" && (
+        // the server renders the full grid; the URL filter applies in the browser
+        <Suspense fallback={<EngineeringWork />}>
+          <EngineeringWorkFromUrl />
+        </Suspense>
+      )}
       <FaqSection content={FAQS.portfolio[lang]} badgeLabel={copy.faqBadge} tight />
       <CtaSection content={{ ...copy.cta, href: localizeHref(copy.cta.href, lang) }} />
       <BottomBlur />
