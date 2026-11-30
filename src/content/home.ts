@@ -388,9 +388,9 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     },
     faqBadge: "FAQ",
     cta: {
-      badge: "Let’s Talk",
-      title: ["Got work that takes", "longer than it should?"],
-      text: "Tell us what it is. We’ll get back to you within two working days with a clear view of what we can build.",
+      badge: "LET'S TALK",
+      title: ["What would you like", "to build or improve?"],
+      text: "Tell us about your business challenge or product idea. We'll get back to you within two working days to discuss the next step.",
       button: "Start the Conversation",
       href: "/contact",
     },

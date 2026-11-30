@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { AnalyticsIcon, CalendarCheckIcon, InboxIcon, QuotationIcon } from "@/components/ui/icons";
 import type { Lang } from "@/config/site";
 import styles from "./HomeProduct.module.css";
@@ -19,15 +19,23 @@ const STEP = 6;
  * ends the next screen shows. Clicking a tab picks a screen and stops the
  * rotation. Visitors who prefer reduced motion get no rotation.
  */
+const REDUCED = "(prefers-reduced-motion: reduce)";
+const subscribeReduced = (cb: () => void) => {
+  const mq = window.matchMedia(REDUCED);
+  mq.addEventListener("change", cb);
+  return () => mq.removeEventListener("change", cb);
+};
+
 export default function ProductShowcase({ screens, lang }: { screens: Screen[]; lang: Lang }) {
   const [active, setActive] = useState(0);
-  const [auto, setAuto] = useState(true);
+  const [picked, setPicked] = useState(false);
+  const reduced = useSyncExternalStore(subscribeReduced, () => window.matchMedia(REDUCED).matches, () => false);
+  const auto = !picked && !reduced;
   const [visible, setVisible] = useState(false);
   const [hover, setHover] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) setAuto(false);
     const el = ref.current;
     if (!el) return;
     const io = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0.35 });
@@ -96,7 +104,7 @@ export default function ProductShowcase({ screens, lang }: { screens: Screen[]; 
               className={on ? `${styles.tab} ${styles.tabOn}` : styles.tab}
               onClick={() => {
                 setActive(i);
-                setAuto(false);
+                setPicked(true);
               }}
             >
               <span className={styles.tabHead}>

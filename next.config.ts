@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
   experimental: { globalNotFound: true },
   // case studies moved from the template slugs to the project names
   // (unprefixed URLs get their language from src/proxy.ts first)
+  // Vercel preview/default domains (*.vercel.app) stay out of search results;
+  // only the production domain is indexed
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<sub>.*)\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+    ];
+  },
   async redirects() {
     return CASE_STUDIES.map((c) => ({
       source: `/:lang(en|ar)/portfolio/${c.legacySlug}`,
