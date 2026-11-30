@@ -26,17 +26,17 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         "Your AI Partner,",
         "From Idea to Everyday Use."
       ],
-      intro: "We design, build and integrate AI solutions into business systems, from defining the need to everyday operation. We work from our offices in Riyadh and Alexandria with clients across the Arab world.",
+      intro: "EVEXA combines AI expertise and software engineering to build assistants, automation, business platforms, and digital applications.",
       button: {
         label: "Discuss Your Project",
         href: "/contact"
       }
     },
     approach: {
-      badge: "ABOUT EVEXA",
+      badge: "OUR APPROACH",
       title: [
         "Understand the Work.",
-        "Then Build the AI."
+        "Then Build What Fits."
       ],
       intro: "We start by understanding workflows, how information moves, and the outcomes your team needs.",
       image: {
@@ -65,7 +65,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         {
           tag: "Deliver",
           title: "Ready for Everyday Work",
-          text: "We develop and test with practical scenarios, then prepare the solution for integration and handover.",
+          text: "We develop and test practical scenarios, then prepare the solution for launch, handover, and support.",
           button: {
             label: "Discuss Your Project",
             href: "/contact"
@@ -81,24 +81,24 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
       ],
       points: [
         {
-          title: "AI Assistants in Arabic & English",
-          text: "Assistants that talk with your customers or team and answer accurately from your company’s data and documents."
+          title: "AI Assistants & Knowledge Search",
+          text: "Arabic and English assistants that help teams and customers find useful answers from approved information sources."
         },
         {
           title: "Document & Workflow Automation",
-          text: "Reading documents, extracting their data and turning it into workflow steps, with human review where it matters."
+          text: "Extract data, support document review, and simplify repeatable workflows with appropriate human oversight."
         },
         {
-          title: "Smart Analytics & Reports",
-          text: "Dashboards and reports that summarize performance, with alerts that flag what needs follow-up before it slips."
+          title: "Custom Business Platforms",
+          text: "Systems for projects, clients, HR, operations, approvals, and reporting, built around team responsibilities."
         },
         {
-          title: "Integration With Your Systems",
-          text: "We design integrations with existing business tools and platforms, based on available APIs, permissions, and system requirements."
+          title: "Web & Mobile Applications",
+          text: "Digital products, portals, and mobile experiences designed, developed, and integrated for real users."
         }
       ],
       button: {
-        label: "Explore AI Solutions",
+        label: "Explore Our Solutions",
         href: "/#services"
       },
       image: {
@@ -126,17 +126,17 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         "شريكك في الذكاء الاصطناعي،",
         "من الفكرة إلى التشغيل."
       ],
-      intro: "نصمم حلول الذكاء الاصطناعي ونطوّرها وندمجها في أنظمة الشركات، من تحديد الاحتياج حتى التشغيل اليومي. نعمل من مكتبينا في الرياض والإسكندرية مع عملاء في أنحاء الوطن العربي.",
+      intro: "تجمع EVEXA بين خبرة الذكاء الاصطناعي وهندسة البرمجيات لبناء المساعدات الذكية والأتمتة ومنصات الأعمال والتطبيقات الرقمية.",
       button: {
         label: "ناقش مشروعك",
         href: "/contact"
       }
     },
     approach: {
-      badge: "عن EVEXA",
+      badge: "نهجنا",
       title: [
         "نفهم عملك أولًا.",
-        "ثم نطوّر الحل الذكي."
+        "ثم نبني ما يناسبه."
       ],
       intro: "نبدأ بفهم سير العمل وتدفّق المعلومات، وتحديد النتائج التي يحتاجها فريقك.",
       image: {
@@ -165,7 +165,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         {
           tag: "تسليم",
           title: "جاهزة للاستخدام اليومي",
-          text: "نطوّر الحل ونختبره على سيناريوهات عملية، ثم نجهّزه للتكامل والتسليم.",
+          text: "نطوّر الحل ونختبره على سيناريوهات عملية، ثم نجهّزه للإطلاق والتسليم والدعم.",
           button: {
             label: "ناقش مشروعك",
             href: "/contact"
@@ -181,20 +181,20 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
       ],
       points: [
         {
-          title: "مساعدات ذكية بالعربية والإنجليزية",
-          text: "مساعدات تتحدث مع عملائك أو فريقك، وتجيب بدقة من بيانات شركتك ومستنداتها."
+          title: "المساعدات الذكية والبحث المعرفي",
+          text: "مساعدات بالعربية والإنجليزية تساعد الفرق والعملاء على الوصول إلى إجابات مفيدة من مصادر معلومات معتمدة."
         },
         {
           title: "أتمتة المستندات والإجراءات",
-          text: "قراءة المستندات واستخراج بياناتها وتحويلها إلى خطوات عمل، مع مراجعة بشرية حيث يلزم."
+          text: "استخراج البيانات، ودعم مراجعة المستندات، وتبسيط الإجراءات المتكررة، مع إشراف بشري مناسب."
         },
         {
-          title: "تحليلات وتقارير ذكية",
-          text: "لوحات وتقارير تلخّص أداء العمل، وتنبيهات تكشف ما يحتاج إلى متابعة قبل أن يتأخر."
+          title: "منصات أعمال مخصصة",
+          text: "أنظمة للمشاريع والعملاء والموارد البشرية والعمليات والموافقات والتقارير، مبنية حول مسؤوليات الفريق."
         },
         {
-          title: "الربط مع أنظمتك",
-          text: "نصمم التكامل مع أدوات ومنصات الأعمال الحالية، بحسب واجهات الربط (APIs) المتاحة والصلاحيات ومتطلبات كل نظام."
+          title: "تطبيقات الويب والجوال",
+          text: "منتجات رقمية وبوابات وتجارب جوال، نصممها ونطوّرها وندمجها لمستخدمين حقيقيين."
         }
       ],
       button: {

@@ -111,8 +111,8 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
           answer: "It depends on data readiness, complexity, and integrations. We propose a delivery plan after understanding the scope.",
         },
         {
-          question: "Do you offer products as well as custom AI solutions?",
-          answer: "Yes. We build custom AI solutions, software platforms, and specialized products. Dealplier is one of our own products for B2B sales teams.",
+          question: "Do you offer products as well as custom solutions?",
+          answer: "Yes. Alongside client-specific AI and software projects, we develop specialized products, including Dealplier for B2B sales teams.",
         },
         {
           question: "Can EVEXA build software without AI?",
@@ -146,7 +146,7 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "هل تقدم EVEXA منتجات إلى جانب الحلول المخصصة؟",
-          answer: "نعم. نبني حلول ذكاء اصطناعي مخصصة ومنصات برمجية ومنتجات متخصصة، ومن منتجاتنا Dealplier لفرق مبيعات الشركات.",
+          answer: "نعم. إلى جانب مشاريع الذكاء الاصطناعي والبرمجيات المخصصة لكل عميل، نطوّر منتجات متخصصة، منها Dealplier لفرق مبيعات الشركات.",
         },
         {
           question: "هل تطوّر EVEXA برمجيات بدون ذكاء اصطناعي؟",
