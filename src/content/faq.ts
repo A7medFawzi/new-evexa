@@ -42,7 +42,11 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "Do you also build products?",
-          answer: "Yes. Custom AI is our core focus. We also build specialized products, including Dealplier.",
+          answer: "Yes. We build custom AI solutions, software platforms, and specialized products. Dealplier is one of our own products for B2B sales teams.",
+        },
+        {
+          question: "Can EVEXA build software without AI?",
+          answer: "Yes. We build custom business platforms, dashboards, web and mobile applications, and integrations. We recommend AI only when it adds practical value to the project.",
         },
       ],
     },
@@ -72,7 +76,11 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "هل تطوّرون منتجات أيضًا؟",
-          answer: "نعم. نركز على الحلول المخصصة، ونطوّر منتجات متخصصة من بينها Dealplier.",
+          answer: "نعم. نبني حلول ذكاء اصطناعي مخصصة ومنصات برمجية ومنتجات متخصصة، ومن منتجاتنا Dealplier لفرق مبيعات الشركات.",
+        },
+        {
+          question: "هل تطوّر EVEXA برمجيات بدون ذكاء اصطناعي؟",
+          answer: "نعم. نبني منصات أعمال مخصصة ولوحات متابعة وتطبيقات ويب وجوال وتكاملات بين الأنظمة، ونوصي بالذكاء الاصطناعي فقط عندما يضيف قيمة عملية للمشروع.",
         },
       ],
     },
@@ -104,11 +112,11 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "Do you offer products as well as custom AI solutions?",
-          answer: "Yes. Custom AI solutions are our core focus. We also develop specialized products such as Dealplier for B2B sales teams.",
+          answer: "Yes. We build custom AI solutions, software platforms, and specialized products. Dealplier is one of our own products for B2B sales teams.",
         },
         {
-          question: "Do you also build software and business systems?",
-          answer: "Yes, through our software house, Valien, which builds business systems, platforms and digital applications.",
+          question: "Can EVEXA build software without AI?",
+          answer: "Yes. We build custom business platforms, dashboards, web and mobile applications, and integrations. We recommend AI only when it adds practical value to the project.",
         },
       ],
     },
@@ -138,11 +146,11 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "هل تقدم EVEXA منتجات إلى جانب الحلول المخصصة؟",
-          answer: "نعم. نركز على حلول الذكاء الاصطناعي المخصصة، ونطوّر كذلك منتجات متخصصة مثل Dealplier لدعم فرق مبيعات الشركات.",
+          answer: "نعم. نبني حلول ذكاء اصطناعي مخصصة ومنصات برمجية ومنتجات متخصصة، ومن منتجاتنا Dealplier لفرق مبيعات الشركات.",
         },
         {
-          question: "هل تطورون برمجيات وأنظمة أعمال أيضًا؟",
-          answer: "نعم، عبر شركتنا للبرمجيات Valien، المتخصصة في تطوير أنظمة الأعمال والمنصات والتطبيقات الرقمية.",
+          question: "هل تطوّر EVEXA برمجيات بدون ذكاء اصطناعي؟",
+          answer: "نعم. نبني منصات أعمال مخصصة ولوحات متابعة وتطبيقات ويب وجوال وتكاملات بين الأنظمة، ونوصي بالذكاء الاصطناعي فقط عندما يضيف قيمة عملية للمشروع.",
         },
       ],
     },

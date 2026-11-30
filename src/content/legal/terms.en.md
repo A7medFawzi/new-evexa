@@ -43,13 +43,11 @@ Project requirements, feasibility, pricing, timelines, deliverables, confidentia
 
 Please do not submit passwords, payment-card information, sensitive personal information, or confidential documents through the initial contact form. If sensitive commercial information must be exchanged, appropriate confidentiality arrangements should be agreed first.
 
-## 6. Products, Brands, and External Websites
+## 6. Products and External Websites
 
 The Website may reference Dealplier, a specialized software product, and link to its own website. Dealplier usage, subscriptions where offered, and any related data processing are governed by the terms and privacy documents applicable to that product, not automatically by these Website Terms.
 
-Valien is a distinct software-engineering brand within the same organization, with its own service offering and project engagements. Mentioning Valien does not mean EVEXA and Valien jointly deliver or divide each client project.
-
-Links to these or other websites are provided for reference and convenience. Other websites may apply their own terms and privacy practices. We do not control independent third-party content and are responsible for it only to the extent required by applicable law.
+Links to this or other websites are provided for reference and convenience. Other websites may apply their own terms and privacy practices. We do not control independent third-party content and are responsible for it only to the extent required by applicable law.
 
 ## 7. Website Availability, Disclaimers, and Liability
 
@@ -63,7 +61,7 @@ Nothing in these Terms excludes or limits liability for fraud, intentional misco
 
 Information submitted through the Website is handled as described in the [EVEXA Privacy Policy](/privacy-policy), which explains the categories of information collected, purposes of use, possible service providers, retention, and applicable privacy rights.
 
-Please review the [Privacy Policy](/privacy-policy) before submitting personal information. The Website privacy notice is separate from any privacy documentation governing Dealplier, Valien services, or client-controlled enterprise systems.
+Please review the [Privacy Policy](/privacy-policy) before submitting personal information. The Website privacy notice is separate from any privacy documentation governing Dealplier or client-controlled enterprise systems.
 
 ## 9. Changes, Applicable Law, and Jurisdiction
 

@@ -19,7 +19,6 @@ const EXPLORE_LINKS = [
 ] as const;
 
 const PRODUCT_URL = "https://www.dealplier.com/";
-const SOFTWARE_HOUSE_URL = "https://www.valien.tech/";
 
 /** In-page anchors scroll when the section exists on the current page. */
 function onAnchorClick(href: string) {
@@ -75,7 +74,7 @@ export default function SiteFooter({ lang, dict }: { lang: Lang; dict: Dictionar
             </ul>
           </div>
 
-          {/* product & software house */}
+          {/* product */}
           <div className={`${styles.column} ${styles.ventures}`}>
             <h4 className={styles.heading}>{t.productTitle}</h4>
             <div className={styles.venture}>
@@ -83,14 +82,6 @@ export default function SiteFooter({ lang, dict }: { lang: Lang; dict: Dictionar
                 Dealplier
               </HoverLink>
               <p className={styles.ventureText}>{t.productDescription}</p>
-            </div>
-
-            <h4 className={`${styles.heading} ${styles.secondHeading}`}>{t.softwareHouseTitle}</h4>
-            <div className={styles.venture}>
-              <HoverLink href={SOFTWARE_HOUSE_URL} external restOpacity={0.92} labelClassName={styles.ventureName} after={<ExternalArrow />} className={styles.ventureLink}>
-                Valien
-              </HoverLink>
-              <p className={styles.ventureText}>{t.softwareHouseDescription}</p>
             </div>
           </div>
 

@@ -40,7 +40,6 @@ export function organizationJsonLd(lang: Lang) {
       telephone: "+966538614050",
       availableLanguage: ["Arabic", "English"],
     },
-    subOrganization: { "@type": "Organization", name: "Valien", url: "https://www.valien.tech/" },
     owns: { "@type": "SoftwareApplication", name: "Dealplier", url: "https://www.dealplier.com/", applicationCategory: "BusinessApplication" },
     sameAs: SOCIAL_LINKS.filter((s) => !s.href.startsWith("https://wa.me")).map((s) => s.href),
   };

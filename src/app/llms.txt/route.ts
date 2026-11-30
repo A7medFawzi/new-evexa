@@ -27,7 +27,7 @@ export function GET() {
 
 > ${SITE_SEO.en.description}
 
-EVEXA designs, builds and integrates custom AI solutions into business systems, from defining the need to everyday operation. It works in Arabic and English with clients across the Arab world. Its software house, Valien (https://www.valien.tech/), builds business systems, platforms and digital applications. Its own product, Dealplier (https://www.dealplier.com/), is an AI sales assistant for B2B suppliers.
+EVEXA designs, builds and integrates custom AI solutions into business systems, from defining the need to everyday operation. It works in Arabic and English with clients across the Arab world. It also designs and builds custom business platforms, web and mobile applications, dashboards and integrations. Its own product, Dealplier (https://www.dealplier.com/), is an AI sales assistant for B2B suppliers.
 
 ## What EVEXA builds
 ${capabilities}
