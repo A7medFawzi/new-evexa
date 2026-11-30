@@ -158,7 +158,7 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "Is every featured project AI-powered?",
-          answer: "Yes, and each uses it differently: a shopping assistant and smart search, legal analysis and drafting, or smart reports and alerts.",
+          answer: "Not necessarily. Our selected work includes both AI-driven solutions and dedicated business platforms. Each case highlights the capabilities actually delivered.",
         },
         {
           question: "Can a solution connect to existing systems?",
@@ -188,7 +188,7 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "هل تعتمد جميع المشاريع على الذكاء الاصطناعي؟",
-          answer: "نعم، ويختلف دوره من مشروع لآخر: مساعد تسوق وبحث ذكي، أو تحليل وصياغة قانونية، أو تقارير وتنبيهات ذكية.",
+          answer: "ليس بالضرورة. تضم أعمالنا المختارة حلولًا قائمة على الذكاء الاصطناعي ومنصات أعمال مخصصة، وتوضح كل دراسة حالة القدرات التي نُفّذت فعلًا.",
         },
         {
           question: "هل يمكن ربط الحل بأنظمتنا الحالية؟",
@@ -421,8 +421,8 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
           answer: "Yes. PMS manages users, their roles and their permissions.",
         },
         {
-          question: "Where does AI come in?",
-          answer: "Smart reports summarize project and material status, automatic alerts flag low stock and overdue follow-ups, and smart search finds employee and project records quickly.",
+          question: "Could we build something similar?",
+          answer: "Yes. We start by understanding your team’s procedures and users, then design the system around them.",
         },
       ],
     },
@@ -451,8 +451,8 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
           answer: "نعم. يدير PMS المستخدمين وأدوارهم وصلاحياتهم.",
         },
         {
-          question: "أين يظهر الذكاء الاصطناعي في النظامين؟",
-          answer: "في تقارير ذكية تلخّص حالة المشاريع والمواد، وتنبيهات تلقائية لنقص المخزون والمتابعات المتأخرة، وبحث ذكي يصل إلى سجلات الموظفين والمشاريع بسرعة.",
+          question: "هل يمكن بناء نظام مشابه لشركتنا؟",
+          answer: "نعم. نبدأ بفهم إجراءات فريقك ومستخدميه، ثم نصمم النظام حولها.",
         },
       ],
     },
