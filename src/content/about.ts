@@ -81,20 +81,20 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
       ],
       points: [
         {
-          title: "AI Assistants & Knowledge Search",
-          text: "Arabic and English assistants that help teams and customers find useful answers from approved information sources."
+          title: "AI Assistants in Arabic & English",
+          text: "Assistants that talk with your customers or team and answer accurately from your company’s data and documents."
         },
         {
           title: "Document & Workflow Automation",
-          text: "Extract data, support document review, and simplify repeatable workflows with appropriate human oversight."
+          text: "Reading documents, extracting their data and turning it into workflow steps, with human review where it matters."
         },
         {
-          title: "Custom Business Platforms",
-          text: "Systems for projects, clients, HR, operations, approvals, and reporting, built around team responsibilities."
+          title: "Smart Analytics & Reports",
+          text: "Dashboards and reports that summarize performance, with alerts that flag what needs follow-up before it slips."
         },
         {
-          title: "Web & Mobile Applications",
-          text: "Digital products, portals, and mobile experiences designed, developed, and integrated for real users."
+          title: "Integration With Your Systems",
+          text: "We design integrations with existing business tools and platforms, based on available APIs, permissions, and system requirements."
         }
       ],
       button: {
@@ -181,20 +181,20 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
       ],
       points: [
         {
-          title: "المساعدات الذكية والبحث المعرفي",
-          text: "مساعدات بالعربية والإنجليزية تساعد الفرق والعملاء على الوصول إلى إجابات مفيدة من مصادر معلومات معتمدة."
+          title: "مساعدات ذكية بالعربية والإنجليزية",
+          text: "مساعدات تتحدث مع عملائك أو فريقك، وتجيب بدقة من بيانات شركتك ومستنداتها."
         },
         {
           title: "أتمتة المستندات والإجراءات",
-          text: "استخراج البيانات، ودعم مراجعة المستندات، وتبسيط الإجراءات المتكررة، مع إشراف بشري مناسب."
+          text: "قراءة المستندات واستخراج بياناتها وتحويلها إلى خطوات عمل، مع مراجعة بشرية حيث يلزم."
         },
         {
-          title: "منصات أعمال مخصصة",
-          text: "أنظمة للمشاريع والعملاء والموارد البشرية والعمليات والموافقات والتقارير، مبنية حول مسؤوليات الفريق."
+          title: "تحليلات وتقارير ذكية",
+          text: "لوحات وتقارير تلخّص أداء العمل، وتنبيهات تكشف ما يحتاج إلى متابعة قبل أن يتأخر."
         },
         {
-          title: "تطبيقات الويب والجوال",
-          text: "منتجات رقمية وبوابات وتجارب جوال، نصممها ونطوّرها وندمجها لمستخدمين حقيقيين."
+          title: "الربط مع أنظمتك",
+          text: "نصمم التكامل مع أدوات ومنصات الأعمال الحالية، بحسب واجهات الربط (APIs) المتاحة والصلاحيات ومتطلبات كل نظام."
         }
       ],
       button: {

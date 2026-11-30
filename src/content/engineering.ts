@@ -181,25 +181,6 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
     },
   },
   {
-    slug: "eiffel-tower-electronics",
-    name: "Eiffel Tower Electronics",
-    title: "Eiffel Tower Electronics — E-commerce Platform",
-    category: "E-commerce",
-    filters: ["ecommerce", "web-mobile"],
-    description:
-      "An Arabic e-commerce experience for electronics, robotics, and educational components, designed to simplify product discovery and online shopping.",
-    tags: ["E-commerce", "Electronics", "Web & Mobile"],
-    intro:
-      "An Arabic e-commerce experience for electronics, robotics, and educational components, designed to simplify product discovery and online shopping.",
-    overview:
-      "An Arabic online store for electronics, robotics and educational components. It helps customers discover products, shop easily, and reach project-building tools from the web and mobile.",
-    capabilities: ["Arabic E-commerce Experience", "Product Discovery", "Catalog & Product Presentation", "Online Shopping Workflows"],
-    links: [],
-    cover: img("eiffel-tower-electronics", "cover", "Eiffel Tower Electronics Arabic store on desktop and phone"),
-    gallery: [],
-    verified: true,
-  },
-  {
     slug: "multiforms-advanced",
     name: "Multiforms Advanced",
     title: "Multiforms Advanced — Engineering Website",
@@ -325,11 +306,10 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
     overview:
       "A website for a dental laboratory that presents its services and gives customers clear ways to get in touch.",
     capabilities: ["Corporate Website", "Services Presentation", "Customer Inquiry Pathways"],
-    links: [],
+    links: [{ label: "Visit Website", href: "https://zirconialab.com/" }],
     cover: img("zirconia-lab", "cover", "Dental laboratory website on desktop and phone"),
     gallery: [],
-    // the public zirconialab.com site differs from the project in our records
-    verified: false,
+    verified: true,
   },
 ];
 
