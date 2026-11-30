@@ -28,8 +28,6 @@ const ar: Dictionary = {
     },
     productTitle: "منتجنا",
     productDescription: "إدارة ذكية لطلبات التسعير والمبيعات",
-    softwareHouseTitle: "شركتنا للبرمجيات",
-    softwareHouseDescription: "تطوير أنظمة الأعمال والمنصات والتطبيقات الرقمية.",
     ctaTitle: "لديك مشروع؟",
     ctaText: "أخبرنا بما تودّ تحسينه.",
     ctaButton: "ناقش مشروعك",

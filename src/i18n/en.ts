@@ -26,8 +26,6 @@ const en = {
     },
     productTitle: "Our Product",
     productDescription: "AI-assisted RFQ & sales management",
-    softwareHouseTitle: "Our Software House",
-    softwareHouseDescription: "Business systems, platforms & digital applications.",
     ctaTitle: "Have a project?",
     ctaText: "Tell us what you'd like to improve.",
     ctaButton: "Discuss Your Project",

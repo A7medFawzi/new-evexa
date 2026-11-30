@@ -56,6 +56,14 @@ export interface HomeServicesCopy {
   tags: string[];
 }
 
+export interface HomeSoftwareCopy {
+  badge: string;
+  title: [string, string];
+  body: string;
+  button: { label: string; href: string };
+  cards: { title: string; text: string }[];
+}
+
 export interface HomeTrustCopy {
   badge: string;
   title: [string, string];
@@ -110,6 +118,8 @@ export interface HomeCopy {
   circle: SectionIntro;
   features: HomeFeaturesCopy;
   services: HomeServicesCopy;
+  /** "Beyond AI": software engineering services */
+  software: HomeSoftwareCopy;
   work: HomeWorkCopy;
   /** "Trusted by" section: headline and the client & partner logo wall */
   trust: HomeTrustCopy;
@@ -248,15 +258,15 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       badgeChip: "EVEXA",
       badge: "Custom AI Solutions",
       title: ["AI built around", "how you work."],
-      intro: "We design and integrate AI assistants, knowledge systems, and workflow automation around your data, tools, and operations — in Arabic and English.",
-      introPhone: "AI assistants, knowledge systems and workflow automation, in Arabic and English.",
+      intro: "We design and build AI solutions, business platforms, and digital applications around your workflows, data, and existing tools.",
+      introPhone: "AI solutions, business platforms and digital applications, built around your work.",
       primary: { label: "Discuss Your Project", href: "/contact" },
       secondary: { label: "See Our Work", href: "#work" },
     },
     about: {
       badge: "About EVEXA",
       statement:
-        "Before we suggest any technology, we learn how your team works and where its time goes. Then we build the solution that fixes exactly that.",
+        "Before recommending a solution, we learn how your team works, where information gets stuck, and what needs to improve. Then we choose the right mix of AI, software, and integrations.",
       button: { label: "About EVEXA", href: "/about" },
     },
     circle: {
@@ -301,10 +311,22 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       ],
       tags: ["Knowledge Search", "AI Assistants", "Document AI", "Automation", "Integrations", "Arabic NLP", "Business Data", "Analytics"],
     },
+    software: {
+      badge: "Beyond AI",
+      title: ["Software built for the way", "your business runs."],
+      body: "Not every business challenge needs AI. We also design and develop the platforms, applications, and integrations your teams and customers rely on.",
+      button: { label: "Discuss a Software Project", href: "/contact" },
+      cards: [
+        { title: "Custom Business Platforms", text: "CRM, HR, project operations, approvals, portals, and internal tools shaped around your processes." },
+        { title: "Web & Mobile Applications", text: "Customer portals, service platforms, and applications designed for practical, everyday use." },
+        { title: "Dashboards & Reporting", text: "Operational dashboards, permissions, and reports that help teams see and manage their work." },
+        { title: "Integrations & Digital Experience", text: "Connect APIs and existing systems, with UX and interface design that makes the software easier to use." },
+      ],
+    },
     work: {
       badge: "Selected Work",
       title: ["From retail to legal", "and construction."],
-      body: "A selection of our projects: an AI shopping assistant, a legal platform, and operations systems for a contracting company.",
+      body: "Explore selected AI solutions and custom business platforms, from intelligent commerce and legal workflows to HR and project operations.",
       button: { label: "Explore Our Work", href: "/portfolio" },
       projects: [
         { href: "/portfolio/albetar", label: "AI", title: "Albetar", points: ["Bilingual Product Search", "Semantic Retrieval", "AI Recommendations", "Revenue Forecasting"], tags: ["Commerce AI", "RAG"], images: WORK_IMAGES[0] },
@@ -334,7 +356,7 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     why: {
       badge: "Why EVEXA",
       title: ["We build for what happens", "after the demo."],
-      intro: "Beyond a prototype: integration, permissions, and everyday use.",
+      intro: "From prototypes to day-to-day use: software engineering, integrations, permissions, testing, and handover.",
       image: WHY_IMAGE,
       steps: [
         { tag: "Focus", title: "Business Need First", text: "Agree on the problem and outcome before choosing technology.", tags: ["Use Case", "Clear Outcome"] },
@@ -344,18 +366,18 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     },
     integrations: {
       badge: "Integrations",
-      title: ["Connect AI to the tools", "you already use."],
-      body: "We design integrations with existing business tools and platforms, based on available APIs, permissions, and system requirements.",
+      title: ["Connect the tools your", "business already uses."],
+      body: "We assess and build integrations with existing platforms and databases, based on available APIs, permissions, and each project's technical requirements.",
       button: { label: "Talk About Integration", href: "/contact" },
     },
     process: {
       badge: "Our Process",
-      title: ["From business challenge", "to working AI."],
-      body: "We define, build, test, integrate, and prepare the solution for use.",
+      title: ["From business challenge", "to working systems."],
+      body: "We define, design, build, test, and integrate practical solutions—AI-powered where useful, software-led where that is enough.",
       steps: [
         { title: "Understand", text: "Map workflows, users, data, and success criteria." },
-        { title: "Build & Test", text: "Develop the solution and validate real scenarios." },
-        { title: "Integrate & Deliver", text: "Connect systems and agree on handover steps." },
+        { title: "Build & Test", text: "Design, develop, and validate with practical use cases." },
+        { title: "Integrate & Deliver", text: "Connect the relevant systems, prepare handover, and agree on support." },
       ],
     },
     challenge: {
@@ -378,15 +400,15 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       badgeChip: "EVEXA",
       badge: "حلول ذكاء اصطناعي",
       title: ["حلول ذكاء اصطناعي", "مبنية على طريقة عملك."],
-      intro: "نصمم مساعدات ذكية وأنظمة معرفة وأتمتة لسير العمل، وندمجها مع بياناتك وأدواتك وعملياتك، بالعربية والإنجليزية.",
-      introPhone: "مساعدات ذكية وأنظمة معرفة وأتمتة لسير العمل، بالعربية والإنجليزية.",
+      intro: "نصمم ونبني حلول ذكاء اصطناعي ومنصات أعمال وتطبيقات رقمية حول سير عملك وبياناتك وأدواتك الحالية.",
+      introPhone: "حلول ذكاء اصطناعي ومنصات أعمال وتطبيقات رقمية، مبنية حول عملك.",
       primary: { label: "ناقش مشروعك", href: "/contact" },
       secondary: { label: "استكشف أعمالنا", href: "#work" },
     },
     about: {
       badge: "عن EVEXA",
       statement:
-        "قبل أن نقترح أي تقنية، نفهم كيف يعمل فريقك وأين يضيع وقته، ثم نبني الحل الذي يعالج ذلك تحديدًا.",
+        "قبل أن نقترح أي حل، نفهم كيف يعمل فريقك، وأين تتعطل المعلومات، وما الذي يحتاج إلى تحسين. ثم نختار المزيج المناسب من الذكاء الاصطناعي والبرمجيات والتكاملات.",
       button: { label: "عن EVEXA", href: "/about" },
     },
     circle: {
@@ -431,10 +453,22 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       ],
       tags: ["البحث المعرفي", "المساعدات الذكية", "ذكاء المستندات", "الأتمتة", "التكاملات", "معالجة العربية", "بيانات الأعمال", "التحليلات"],
     },
+    software: {
+      badge: "ما بعد الذكاء الاصطناعي",
+      title: ["برمجيات مبنية على", "طريقة عمل شركتك."],
+      body: "ليس كل تحدٍّ في العمل يحتاج إلى ذكاء اصطناعي. نصمم ونطوّر أيضًا المنصات والتطبيقات والتكاملات التي يعتمد عليها فريقك وعملاؤك.",
+      button: { label: "ناقش مشروعًا برمجيًا", href: "/contact" },
+      cards: [
+        { title: "منصات أعمال مخصصة", text: "أنظمة CRM والموارد البشرية وتشغيل المشاريع والموافقات والبوابات والأدوات الداخلية، مصممة حول إجراءاتك." },
+        { title: "تطبيقات الويب والجوال", text: "بوابات العملاء ومنصات الخدمات وتطبيقات مصممة للاستخدام اليومي العملي." },
+        { title: "لوحات المتابعة والتقارير", text: "لوحات تشغيلية وصلاحيات وتقارير تساعد الفرق على رؤية عملها وإدارته." },
+        { title: "التكاملات وتجربة الاستخدام", text: "ربط واجهات APIs والأنظمة الحالية، مع تصميم واجهات وتجربة استخدام تجعل البرمجيات أسهل." },
+      ],
+    },
     work: {
       badge: "من أعمالنا",
       title: ["من التجارة إلى القانون", "والمقاولات."],
-      body: "نماذج مختارة من مشاريعنا: مساعد تسوق ذكي، ومنصة قانونية، وأنظمة تشغيل لشركة مقاولات.",
+      body: "استكشف حلول ذكاء اصطناعي ومنصات أعمال مخصصة مختارة، من التجارة الذكية ومسارات العمل القانونية إلى الموارد البشرية وتشغيل المشاريع.",
       button: { label: "استكشف أعمالنا", href: "/portfolio" },
       projects: [
         { href: "/portfolio/albetar", label: "AI", title: "Albetar", points: ["بحث منتجات بلغتين", "استرجاع دلالي", "توصيات ذكية", "توقعات الإيرادات"], tags: ["ذكاء التجارة", "RAG"], images: WORK_IMAGES[0] },
@@ -464,7 +498,7 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     why: {
       badge: "لماذا EVEXA",
       title: ["نهتم بما يحدث", "بعد العرض التجريبي."],
-      intro: "ما بعد النموذج التجريبي: تكامل وصلاحيات واستخدام عملي.",
+      intro: "من النموذج الأولي إلى الاستخدام اليومي: هندسة البرمجيات والتكاملات والصلاحيات والاختبار والتسليم.",
       image: WHY_IMAGE,
       steps: [
         { tag: "الاحتياج", title: "احتياجات العمل أولًا", text: "نحدد المشكلة والنتيجة المطلوبة قبل اختيار التقنية.", tags: ["حالة استخدام", "نتيجة واضحة"] },
@@ -474,18 +508,18 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     },
     integrations: {
       badge: "التكاملات",
-      title: ["اربط الذكاء الاصطناعي", "بأنظمتك الحالية."],
-      body: "نصمم التكامل مع أدوات ومنصات الأعمال الحالية، بحسب واجهات الربط (APIs) المتاحة والصلاحيات ومتطلبات كل نظام.",
+      title: ["اربط الأدوات التي", "تعتمد عليها شركتك."],
+      body: "ندرس ونبني التكامل مع المنصات وقواعد البيانات الحالية، بحسب واجهات الربط (APIs) المتاحة والصلاحيات والمتطلبات التقنية لكل مشروع.",
       button: { label: "ناقش متطلبات التكامل", href: "/contact" },
     },
     process: {
       badge: "منهجيتنا",
-      title: ["من تحديات العمل", "إلى حلول عملية."],
-      body: "نحدد الاحتياج، ونطوّر الحل ونختبره، ثم نجهزه للتكامل والتسليم.",
+      title: ["من تحديات العمل", "إلى أنظمة تعمل فعلًا."],
+      body: "نحدد الحلول العملية ونصممها ونبنيها ونختبرها وندمجها: بالذكاء الاصطناعي حيث يفيد، وبالبرمجيات حيث تكفي.",
       steps: [
-        { title: "فهم الاحتياج", text: "ندرس الإجراءات والمستخدمين والبيانات والنتائج المطلوبة." },
-        { title: "التطوير والاختبار", text: "نطور الحل ونختبره على سيناريوهات واقعية." },
-        { title: "التكامل والتسليم", text: "نربط الأنظمة ونجهز التسليم والخطوات التالية." },
+        { title: "فهم الاحتياج", text: "نحدد سير العمل والمستخدمين والبيانات ومعايير النجاح." },
+        { title: "التطوير والاختبار", text: "نصمم ونطوّر ونختبر على حالات استخدام عملية." },
+        { title: "التكامل والتسليم", text: "نربط الأنظمة المعنية، ونجهز التسليم، ونتفق على الدعم." },
       ],
     },
     challenge: {
