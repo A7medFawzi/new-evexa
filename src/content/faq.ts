@@ -158,7 +158,7 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "Is every featured project AI-powered?",
-          answer: "Yes, and each uses it differently: a shopping assistant and smart search, legal analysis and drafting, or smart reports and alerts.",
+          answer: "Not necessarily. Our selected work includes both AI-driven solutions and dedicated business platforms. Each case highlights the capabilities actually delivered.",
         },
         {
           question: "Can a solution connect to existing systems?",
@@ -188,7 +188,7 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
         },
         {
           question: "هل تعتمد جميع المشاريع على الذكاء الاصطناعي؟",
-          answer: "نعم، ويختلف دوره من مشروع لآخر: مساعد تسوق وبحث ذكي، أو تحليل وصياغة قانونية، أو تقارير وتنبيهات ذكية.",
+          answer: "ليس بالضرورة. تضم أعمالنا المختارة حلولًا قائمة على الذكاء الاصطناعي ومنصات أعمال مخصصة، وتوضح كل دراسة حالة القدرات التي نُفّذت فعلًا.",
         },
         {
           question: "هل يمكن ربط الحل بأنظمتنا الحالية؟",

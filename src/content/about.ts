@@ -67,7 +67,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
           title: "Ready for Everyday Work",
           text: "We develop and test with practical scenarios, then prepare the solution for integration and handover.",
           button: {
-            label: "Book a Discovery Call",
+            label: "Discuss Your Project",
             href: "/contact"
           }
         }
@@ -94,7 +94,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         },
         {
           title: "Integration With Your Systems",
-          text: "Connecting AI to the tools you already use, such as Outlook, SAP, Salesforce and your databases."
+          text: "We design integrations with existing business tools and platforms, based on available APIs, permissions, and system requirements."
         }
       ],
       button: {
@@ -113,8 +113,8 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         "Let’s Understand Your Work",
         "Before We Suggest Anything."
       ],
-      text: "Book a free discovery session. We’ll understand your needs and suggest a practical first step.",
-      button: "Book a Free Discovery Call",
+      text: "Start with a free discovery session. We’ll understand your needs and suggest a practical first step.",
+      button: "Discuss Your Project",
       href: "/contact"
     }
   },
@@ -167,7 +167,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
           title: "جاهزة للاستخدام اليومي",
           text: "نطوّر الحل ونختبره على سيناريوهات عملية، ثم نجهّزه للتكامل والتسليم.",
           button: {
-            label: "احجز جلسة استكشافية",
+            label: "ناقش مشروعك",
             href: "/contact"
           }
         }
@@ -194,7 +194,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         },
         {
           title: "الربط مع أنظمتك",
-          text: "ربط الذكاء الاصطناعي بالأنظمة التي تستخدمها، مثل Outlook أو SAP أو Salesforce أو قواعد البيانات."
+          text: "نصمم التكامل مع أدوات ومنصات الأعمال الحالية، بحسب واجهات الربط (APIs) المتاحة والصلاحيات ومتطلبات كل نظام."
         }
       ],
       button: {
@@ -213,8 +213,8 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         "لنتعرّف على عملك",
         "قبل أن نقترح أي شيء."
       ],
-      text: "احجز جلسة استكشافية مجانية، نفهم فيها احتياجك ونقترح خطوة أولى عملية.",
-      button: "احجز جلسة مجانية",
+      text: "ابدأ بجلسة استكشافية مجانية، نفهم فيها احتياجك ونقترح خطوة أولى عملية.",
+      button: "ناقش مشروعك",
       href: "/contact"
     }
   },

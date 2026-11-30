@@ -248,9 +248,9 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       badgeChip: "EVEXA",
       badge: "Custom AI Solutions",
       title: ["AI built around", "how you work."],
-      intro: "We build AI assistants and business systems that work on your documents, data and existing tools, in Arabic and English.",
-      introPhone: "AI assistants and business systems that work on your data and tools.",
-      primary: { label: "Book a Discovery Call", href: "/contact" },
+      intro: "We design and integrate AI assistants, knowledge systems, and workflow automation around your data, tools, and operations — in Arabic and English.",
+      introPhone: "AI assistants, knowledge systems and workflow automation, in Arabic and English.",
+      primary: { label: "Discuss Your Project", href: "/contact" },
       secondary: { label: "See Our Work", href: "#work" },
     },
     about: {
@@ -319,10 +319,10 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     },
     product: {
       badge: "Our Product · AI Sales Assistant",
-      title: ["Every RFQ followed up.", "Every quotation closed."],
-      body: "Dealplier is the AI sales assistant we built for B2B suppliers. It reads RFQ emails and quotation PDFs, pulls out the details, and gives every salesperson one daily follow-up list, in Arabic and English.",
+      title: ["Every RFQ in view.", "Every next step clear."],
+      body: "AI-assisted RFQ tracking, quotations, and follow-ups for B2B sales teams.",
       button: { label: "Explore Dealplier", href: "https://www.dealplier.com/" },
-      demo: { label: "Book a Demo", href: "/contact" },
+      demo: { label: "Request a Demo", href: "/contact" },
       tabs: [
         { title: "RFQ Inbox", text: "AI reads RFQ emails and attachments and pulls out the company, project, reference and deadline, each with its source.", callout: "Detected from the email · please confirm" },
         { title: "My Day", text: "Each morning, every salesperson sees what is overdue, what is due today, and a suggested next step for each deal.", callout: "Suggested next step · accept or dismiss" },
@@ -345,7 +345,7 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     integrations: {
       badge: "Integrations",
       title: ["Connect AI to the tools", "you already use."],
-      body: "We connect AI to the systems you already use, such as Outlook, SAP, Salesforce and your databases, without changing how your team works.",
+      body: "We design integrations with existing business tools and platforms, based on available APIs, permissions, and system requirements.",
       button: { label: "Talk About Integration", href: "/contact" },
     },
     process: {
@@ -378,9 +378,9 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       badgeChip: "EVEXA",
       badge: "حلول ذكاء اصطناعي",
       title: ["حلول ذكاء اصطناعي", "مبنية على طريقة عملك."],
-      intro: "نبني مساعدات ذكية وأنظمة أعمال تعمل على مستنداتك وبياناتك وأنظمتك الحالية، بالعربية والإنجليزية.",
-      introPhone: "مساعدات ذكية وأنظمة أعمال تعمل على بياناتك وأنظمتك الحالية.",
-      primary: { label: "احجز جلسة استكشافية", href: "/contact" },
+      intro: "نصمم مساعدات ذكية وأنظمة معرفة وأتمتة لسير العمل، وندمجها مع بياناتك وأدواتك وعملياتك، بالعربية والإنجليزية.",
+      introPhone: "مساعدات ذكية وأنظمة معرفة وأتمتة لسير العمل، بالعربية والإنجليزية.",
+      primary: { label: "ناقش مشروعك", href: "/contact" },
       secondary: { label: "استكشف أعمالنا", href: "#work" },
     },
     about: {
@@ -449,8 +449,8 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     },
     product: {
       badge: "منتجنا · مساعد مبيعات بالذكاء الاصطناعي",
-      title: ["ولا طلب تسعير يضيع،", "ولا عرض سعر يُنسى."],
-      body: "Dealplier مساعد مبيعات بالذكاء الاصطناعي بنيناه لشركات التوريد. يقرأ إيميلات طلبات التسعير وملفات عروض الأسعار، ويستخرج تفاصيلها، ويعطي كل مندوب قائمة متابعة يومية، بالعربي والإنجليزي.",
+      title: ["كل طلب تسعير أمامك،", "وكل خطوة تالية واضحة."],
+      body: "متابعة طلبات التسعير وعروض الأسعار والمتابعات بمساعدة الذكاء الاصطناعي، لفرق مبيعات الشركات.",
       button: { label: "اكتشف Dealplier", href: "https://www.dealplier.com/" },
       demo: { label: "اطلب عرضًا تجريبيًا", href: "/contact" },
       tabs: [
@@ -475,7 +475,7 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     integrations: {
       badge: "التكاملات",
       title: ["اربط الذكاء الاصطناعي", "بأنظمتك الحالية."],
-      body: "نربط الذكاء الاصطناعي بأنظمتك الحالية، مثل Outlook أو SAP أو Salesforce أو قواعد البيانات، دون أن تغيّر طريقة عمل فريقك.",
+      body: "نصمم التكامل مع أدوات ومنصات الأعمال الحالية، بحسب واجهات الربط (APIs) المتاحة والصلاحيات ومتطلبات كل نظام.",
       button: { label: "ناقش متطلبات التكامل", href: "/contact" },
     },
     process: {

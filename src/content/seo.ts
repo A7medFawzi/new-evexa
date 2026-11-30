@@ -67,12 +67,12 @@ export const PAGE_SEO: Record<SeoPageKey, Record<Lang, PageSeo>> = {
     en: {
       title: "Contact Us",
       description:
-        "Tell EVEXA what you want to improve and book a free discovery session. We reply within two working days. Offices in Riyadh and Alexandria.",
+        "Tell EVEXA what you want to improve and request a free discovery session. We reply within two working days. Offices in Riyadh and Alexandria.",
     },
     ar: {
       title: "تواصل معنا",
       description:
-        "أخبر EVEXA بما ترغب في تطويره واحجز جلسة استكشافية مجانية، ونعود إليك خلال يومي عمل. مكاتبنا في الرياض والإسكندرية.",
+        "أخبر EVEXA بما ترغب في تطويره واطلب جلسة استكشافية مجانية، ونعود إليك خلال يومي عمل. مكاتبنا في الرياض والإسكندرية.",
     },
   },
   privacy: {
