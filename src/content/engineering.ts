@@ -296,19 +296,25 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
   {
     slug: "zirconia-lab",
     name: "Zirconia Lab",
-    title: "Zirconia Lab — Digital Experience",
-    category: "Corporate Website",
-    filters: ["digital-experiences", "web-mobile"],
+    title: "Zirconia Lab — Website & Customer Portal",
+    category: "Corporate Website · Customer Portal",
+    filters: ["digital-experiences", "web-mobile", "business-platforms"],
     description:
-      "A digital experience for a dental laboratory, designed to present its services and provide clear customer inquiry pathways.",
-    tags: ["Corporate Website", "Dental Laboratory"],
-    intro: "A digital experience for a dental laboratory, designed to present its services and provide clear customer inquiry pathways.",
+      "A digital platform combining a dental laboratory's corporate website with a customer portal, providing a connected experience for service discovery and customer workflows.",
+    tags: ["Corporate Website", "Customer Portal", "Dental Laboratory"],
+    intro:
+      "A digital platform combining a dental laboratory's corporate website with a customer portal, providing a connected experience for service discovery and customer workflows.",
     overview:
-      "A website for a dental laboratory that presents its services and gives customers clear ways to get in touch.",
-    capabilities: ["Corporate Website", "Services Presentation", "Customer Inquiry Pathways"],
+      "The platform brings a dental laboratory's website and its day-to-day customer workflows together. Dental offices can explore the lab's services and fee schedule, then send cases, request shipping labels and supplies, and pay online from the same place.",
+    capabilities: ["Corporate Website", "Customer Portal", "Digital Case Submission", "Shipping Requests", "Online Payments"],
     links: [{ label: "Visit Website", href: "https://zirconialab.com/" }],
-    cover: img("zirconia-lab", "cover", "Dental laboratory website on desktop and phone"),
-    gallery: [],
+    cover: img("zirconia-lab", "cover", "Zirconia Lab website on desktop and phone"),
+    gallery: [
+      img("zirconia-lab", "home", "Zirconia Lab home page: together, we make every case seamless and predictable"),
+      img("zirconia-lab", "cases", "Zirconia Lab customer area: send your case and request supplies"),
+      img("zirconia-lab", "case-submission", "Zirconia Lab case submission with Rx forms and digital case upload"),
+      img("zirconia-lab", "mobile", "Zirconia Lab website on a phone", true),
+    ],
     verified: true,
   },
 ];
