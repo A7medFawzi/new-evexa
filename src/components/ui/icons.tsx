@@ -259,3 +259,28 @@ export function CheckBadgeIcon({ size = 23 }: { size?: number }) {
     </svg>
   );
 }
+
+/* ---- Engineering capabilities (drawn on the Phosphor 256 grid, fill weight) ---- */
+
+function Filled({ size, d }: { size: number; d: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 256 256" fill="currentColor" fillRule="evenodd" aria-hidden="true" focusable="false">
+      <path d={d} />
+    </svg>
+  );
+}
+
+/** Web & mobile — a monitor and a phone. */
+export function DevicesIcon({ size = 13 }: { size?: number }) {
+  return <Filled size={size} d="M28,40H140a12,12,0,0,1,12,12v88a12,12,0,0,1-12,12H28a12,12,0,0,1-12-12V52A12,12,0,0,1,28,40Zm4,16v80H136V56ZM56,168h56v16H56ZM180,72h48a12,12,0,0,1,12,12V212a12,12,0,0,1-12,12H180a12,12,0,0,1-12-12V84A12,12,0,0,1,180,72Zm4,16V208h40V88Z" />;
+}
+
+/** E-commerce — a shopping bag. */
+export function BagIcon({ size = 13 }: { size?: number }) {
+  return <Filled size={size} d="M56,72H200a12,12,0,0,1,12,11l12,120a12,12,0,0,1-12,13H44a12,12,0,0,1-12-13L44,83A12,12,0,0,1,56,72ZM88,72a40,40,0,0,1,80,0H152a24,24,0,0,0-48,0ZM88,104a40,40,0,0,0,80,0H152a24,24,0,0,1-48,0Z" />;
+}
+
+/** SaaS — a cloud. */
+export function CloudIcon({ size = 13 }: { size?: number }) {
+  return <Filled size={size} d="M76,208a60,60,0,0,1-6-119.7A72,72,0,0,1,207,106,52,52,0,0,1,188,208Z" />;
+}

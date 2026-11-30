@@ -1,13 +1,13 @@
 ---
 title: Terms & Conditions
-effectiveDate: Effective Date: January 1, 2026
+effectiveDate: Effective Date: January 1, 2026 · Last Updated: November 30, 2026
 ---
 
 ## 1. About These Terms and Their Scope
 
 These Terms & Conditions (the “Terms”) concern access to and use of the public EVEXA corporate website at [evexa.tech](https://evexa.tech) (the “Website”). The Website is operated under the EVEXA brand by EVEXA for Artificial Intelligence Solutions (إيفيسكا لحلول الذكاء الاصطناعي) (the “Operator”).
 
-The Website introduces EVEXA, its custom AI solutions, selected work, and ways to submit business inquiries. These Terms address the Website only. They do not replace or govern separately agreed client contracts, enterprise deployments, or the terms of independent software products.
+The Website introduces EVEXA, its custom AI solutions, software engineering capabilities, selected work, and channels for business inquiries. These Terms govern use of the corporate Website only. They do not replace separately agreed client contracts, enterprise deployment agreements, or terms applicable to independent software products.
 
 Nothing on this page, including access to or browsing of the Website, by itself creates a project contract, paid subscription, or other commercial engagement.
 
@@ -24,6 +24,8 @@ Nothing in this section restricts activities that applicable law expressly permi
 Service descriptions, articles, technical information, and case studies are provided for general business information. We aim to keep the content useful and current, but descriptions, technologies, availability, and examples may change.
 
 Published projects illustrate selected capabilities and approaches; they do not guarantee that the same functions, delivery times, or results will apply to another organization. Client names, projects, and third-party references should not be interpreted as ongoing endorsements unless expressly stated and authorized.
+
+Portfolio materials may include selected work and relevant previous experience of the EVEXA team, where appropriate rights and permissions exist. Such references do not imply that every featured project was originally contracted under the EVEXA legal entity or that third parties endorse EVEXA.
 
 Information about AI-assisted capabilities is descriptive and does not constitute legal, medical, financial, or other regulated professional advice.
 
@@ -45,9 +47,11 @@ Please do not submit passwords, payment-card information, sensitive personal inf
 
 ## 6. Products and External Websites
 
-The Website may reference Dealplier, a specialized software product, and link to its own website. Dealplier usage, subscriptions where offered, and any related data processing are governed by the terms and privacy documents applicable to that product, not automatically by these Website Terms.
+The Website may reference Dealplier and other software products or digital platforms associated with EVEXA's work. Where a product operates under separate terms of service, software licenses, or privacy policies, those documents govern the use of that product.
 
-Links to this or other websites are provided for reference and convenience. Other websites may apply their own terms and privacy practices. We do not control independent third-party content and are responsible for it only to the extent required by applicable law.
+Project references may include links to client websites, application marketplaces, and other external platforms for informational purposes.
+
+External websites may apply their own terms and privacy practices. EVEXA does not control independent third-party content and is responsible for such content only to the extent required by applicable law.
 
 ## 7. Website Availability, Disclaimers, and Liability
 
@@ -61,7 +65,7 @@ Nothing in these Terms excludes or limits liability for fraud, intentional misco
 
 Information submitted through the Website is handled as described in the [EVEXA Privacy Policy](/privacy-policy), which explains the categories of information collected, purposes of use, possible service providers, retention, and applicable privacy rights.
 
-Please review the [Privacy Policy](/privacy-policy) before submitting personal information. The Website privacy notice is separate from any privacy documentation governing Dealplier or client-controlled enterprise systems.
+Please review the EVEXA [Privacy Policy](/privacy-policy) before submitting personal information. The Website privacy notice is separate from any privacy documentation applicable to independent software products, client-specific deployments, or client-controlled enterprise systems.
 
 ## 9. Changes, Applicable Law, and Jurisdiction
 

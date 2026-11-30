@@ -15,9 +15,9 @@ export interface PageSeo {
 
 export const SITE_SEO: Record<Lang, PageSeo> = {
   en: {
-    title: "EVEXA - Custom AI Solutions for Business",
+    title: "EVEXA | Custom AI Solutions for Business",
     description:
-      "EVEXA builds custom AI for businesses: Arabic and English assistants, document automation, smart reports and integrations. Offices in Riyadh and Alexandria.",
+      "EVEXA builds custom AI assistants, knowledge systems, workflow automation, and intelligent business platforms for companies in Saudi Arabia, Egypt, and the Arab world.",
   },
   ar: {
     title: "EVEXA - حلول ذكاء اصطناعي مخصصة للشركات",
@@ -29,9 +29,9 @@ export const SITE_SEO: Record<Lang, PageSeo> = {
 export const PAGE_SEO: Record<SeoPageKey, Record<Lang, PageSeo>> = {
   home: {
     en: {
-      title: "EVEXA - Custom AI Solutions for Business",
+      title: "EVEXA | Custom AI Solutions for Business",
       description:
-        "EVEXA builds custom AI for businesses: Arabic and English assistants, document automation, smart reports and integrations. Offices in Riyadh and Alexandria.",
+        "EVEXA builds custom AI assistants, knowledge systems, workflow automation, and intelligent business platforms for companies in Saudi Arabia, Egypt, and the Arab world.",
     },
     ar: {
       title: "EVEXA - حلول ذكاء اصطناعي مخصصة للشركات",
@@ -53,9 +53,9 @@ export const PAGE_SEO: Record<SeoPageKey, Record<Lang, PageSeo>> = {
   },
   portfolio: {
     en: {
-      title: "Our Work",
+      title: "Our Work | AI Solutions & Digital Platforms | EVEXA",
       description:
-        "Selected EVEXA projects: Albetar’s AI shopping assistant, the Mohami Smart legal platform, and Bin Delamah’s HR and project platforms.",
+        "Explore EVEXA's selected AI solutions and engineering experience across business platforms, e-commerce, SaaS products, and digital applications.",
     },
     ar: {
       title: "أعمالنا",

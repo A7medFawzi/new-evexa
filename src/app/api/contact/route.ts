@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import fs from "fs";
 import path from "path";
-import { COUNTRIES, INTERESTS } from "@/content/contact";
+import { COUNTRIES, INTERESTS, LEGACY_INTERESTS } from "@/content/contact";
 import { SITE_URL } from "@/config/site";
 import { formatAutoReply, formatSubmissionEmail, isAutoReplyEnabled, isMailConfigured, sendMail } from "@/lib/mailer";
 
@@ -59,7 +59,7 @@ const json = (body: object, status = 200) => NextResponse.json(body, { status })
 
 /** Readable English name for a submitted option value ("EG" -> "Egypt"). */
 const COUNTRY_NAMES = new Map(COUNTRIES.en.flatMap((g) => g.options).map((o) => [o.value, o.label]));
-const INTEREST_NAMES = new Map(INTERESTS.en.map((o) => [o.value, o.label]));
+const INTEREST_NAMES = new Map([...INTERESTS.en, ...LEGACY_INTERESTS].map((o) => [o.value, o.label]));
 const describe = (names: Map<string, string>, value?: string) => (value ? names.get(value) ?? value : undefined);
 
 export async function POST(req: NextRequest) {

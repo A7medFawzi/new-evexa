@@ -328,6 +328,10 @@ export const COUNTRIES: Record<Lang, OptionGroup[]> = {
   ],
 };
 
+/**
+ * Areas of interest. The Arabic list keeps its approved labels until Arabic
+ * copy for the new software options is provided.
+ */
 export const INTERESTS: Record<Lang, Option[]> = {
   en: [
     { value: "custom-ai", label: "Custom AI Solution" },
@@ -336,10 +340,11 @@ export const INTERESTS: Record<Lang, Option[]> = {
     { value: "document-ai", label: "Document Intelligence" },
     { value: "workflow-automation", label: "Workflow Automation" },
     { value: "ai-integration", label: "AI Integration" },
-    { value: "business-platform", label: "Custom Business Platform" },
-    { value: "web-mobile", label: "Web or Mobile Application" },
-    { value: "dashboards-integrations", label: "Dashboards & System Integrations" },
-    { value: "product-design", label: "Digital Product Design & Experience" },
+    { value: "business-platform", label: "Business Platform Development" },
+    { value: "ecommerce", label: "E-commerce Development" },
+    { value: "web-mobile", label: "Web & Mobile Applications" },
+    { value: "saas", label: "SaaS Product Development" },
+    { value: "corporate-website", label: "Corporate Website" },
     { value: "dealplier", label: "Dealplier Inquiry" },
     { value: "not-sure", label: "Not Sure Yet" },
   ],
@@ -464,3 +469,9 @@ export const CONTACT_COPY: Record<Lang, ContactCopy> = {
   },
 };
 
+
+/** Option values no longer offered on the form, still named in notification emails. */
+export const LEGACY_INTERESTS: Option[] = [
+  { value: "dashboards-integrations", label: "Dashboards & System Integrations" },
+  { value: "product-design", label: "Digital Product Design & Experience" },
+];

@@ -17,7 +17,7 @@ export default function CaseHero({
   lang,
   badge,
 }: {
-  copy: CaseStudyCopy;
+  copy: Pick<CaseStudyCopy, "title" | "intro" | "tags" | "facts" | "button">;
   lang: Lang;
   badge: { chip: string; label: string };
 }) {

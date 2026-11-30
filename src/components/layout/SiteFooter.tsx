@@ -6,6 +6,7 @@ import HoverLink from "@/components/ui/HoverLink";
 import PrimaryButton from "@/components/ui/PrimaryButton";
 import { CONTACT_HREF, localizeHref, type Lang } from "@/config/site";
 import { SOCIAL_LINKS } from "@/config/social";
+import { ENGINEERING_FOOTER } from "@/content/engineering";
 import type { Dictionary } from "@/i18n";
 import { scrollToSection } from "@/lib/scroll";
 import styles from "./SiteFooter.module.css";
@@ -83,6 +84,22 @@ export default function SiteFooter({ lang, dict }: { lang: Lang; dict: Dictionar
               </HoverLink>
               <p className={styles.ventureText}>{t.productDescription}</p>
             </div>
+
+            {/* English only until Arabic copy is approved */}
+            {lang === "en" && (
+              <>
+                <h4 className={`${styles.heading} ${styles.secondHeading}`}>{ENGINEERING_FOOTER.title}</h4>
+                <ul className={styles.linkList}>
+                  {ENGINEERING_FOOTER.links.map((link) => (
+                    <li key={link.filter}>
+                      <HoverLink href={`${to("/portfolio")}?filter=${link.filter}#engineering-work`} restOpacity={0.8}>
+                        {link.label}
+                      </HoverLink>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
           </div>
 
           {/* contact */}

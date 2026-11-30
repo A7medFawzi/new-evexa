@@ -17,10 +17,13 @@ import {
 } from "@/config/site";
 import type { Dictionary } from "@/i18n";
 import { scrollToSection } from "@/lib/scroll";
+import { ENGINEERING_PROJECTS } from "@/content/engineering";
 import styles from "./SiteHeader.module.css";
 
 const MENU_EASE = [0.25, 0.1, 0.25, 1] as const;
 const HIDE_AFTER_PX = 250;
+
+const ENGINEERING_SLUGS = new Set(ENGINEERING_PROJECTS.map((p) => p.slug));
 
 export default function SiteHeader({ lang, dict }: { lang: Lang; dict: Dictionary }) {
   const pathname = usePathname();
@@ -99,7 +102,9 @@ export default function SiteHeader({ lang, dict }: { lang: Lang; dict: Dictionar
 
   const switchLang = (target: Lang) => {
     if (target === lang) return;
-    const rest = stripLang(pathname);
+    let rest = stripLang(pathname);
+    // engineering project pages are English only: Arabic goes to Our Work
+    if (target !== "en" && ENGINEERING_SLUGS.has(rest.replace(/^\/portfolio\//, ""))) rest = "/portfolio";
     router.push(`/${target}${rest === "/" ? "" : rest}`);
   };
 

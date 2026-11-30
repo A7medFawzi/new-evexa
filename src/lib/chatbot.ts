@@ -7,6 +7,7 @@ import { SITE_URL } from "@/config/site";
 import { FAQS } from "@/content/faq";
 import { HOME_COPY } from "@/content/home";
 import { CASE_STUDIES } from "@/content/projects";
+import { ENGINEERING_PROJECTS } from "@/content/engineering";
 
 const CONTACT_EMAIL = "info@evexa.tech";
 const WHATSAPP = "+966 53 861 4050";
@@ -23,6 +24,9 @@ function knowledge(): string {
     const blocks = c.blocks.map((b) => `  ${b.title}: ${b.text}`).join("\n");
     return `- ${c.name} (${SITE_URL}/en/portfolio/${study.slug}): ${c.intro} [${facts}]\n${blocks}`;
   }).join("\n");
+  const engineering = ENGINEERING_PROJECTS.filter((p) => p.verified)
+    .map((p) => `- ${p.title} (${SITE_URL}/en/portfolio/${p.slug}): ${p.description}`)
+    .join("\n");
   const seen = new Set<string>();
   const faq = Object.values(FAQS)
     .flatMap((page) => page.en.items)
@@ -63,6 +67,9 @@ ${process}
 
 # Selected work
 ${projects}
+
+# Engineering work (software projects by the EVEXA team; English pages)
+${engineering}
 
 Arabic names: Albetar = البيطار، Mohami Smart = محامي سمارت، Bin Delamah = بن دلامة (write it exactly so).
 Note: Albetar is a computer-hardware store (PCs, workstations, components and accessories), not tools or construction equipment.

@@ -3,6 +3,7 @@ import { PAGE_SEO } from "@/content/seo";
 import { pageMetadata } from "@/lib/seo";
 import BottomBlur from "@/components/layout/BottomBlur";
 import CustomCursor from "@/components/motion/CustomCursor";
+import EngineeringWork from "@/components/portfolio/EngineeringWork";
 import ProjectList from "@/components/portfolio/ProjectList";
 import CtaSection from "@/components/sections/CtaSection";
 import FaqSection from "@/components/sections/FaqSection";
@@ -13,7 +14,7 @@ import { PORTFOLIO_COPY } from "@/content/portfolio";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const lang = (await params).lang as Lang;
-  return pageMetadata({ lang, route: "/portfolio", ...PAGE_SEO.portfolio[lang] });
+  return pageMetadata({ lang, route: "/portfolio", ...PAGE_SEO.portfolio[lang], absoluteTitle: lang === "en" });
 }
 
 export default async function PortfolioPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -30,6 +31,8 @@ export default async function PortfolioPage({ params }: { params: Promise<{ lang
       >
         <ProjectList lang={lang} projects={copy.projects} />
       </PageHero>
+      {/* Engineering Work: English only until Arabic copy is approved */}
+      {lang === "en" && <EngineeringWork />}
       <FaqSection content={FAQS.portfolio[lang]} badgeLabel={copy.faqBadge} tight />
       <CtaSection content={{ ...copy.cta, href: localizeHref(copy.cta.href, lang) }} />
       <BottomBlur />
