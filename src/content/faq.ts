@@ -115,8 +115,8 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
           answer: "Yes. Alongside client-specific AI and software projects, we develop specialized products, including Dealplier for B2B sales teams.",
         },
         {
-          question: "Can EVEXA build software without AI?",
-          answer: "Yes. We build custom business platforms, dashboards, web and mobile applications, and integrations. We recommend AI only when it adds practical value to the project.",
+          question: "Do you also build software and business systems?",
+          answer: "Yes. Our engineering team develops custom business platforms, e-commerce systems, web and mobile applications, and SaaS products. These can be delivered independently or integrated with AI when it serves the business need.",
         },
       ],
     },
@@ -162,11 +162,15 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
       items: [
         {
           question: "What kinds of projects are featured?",
-          answer: "Selected AI solutions and operational platforms created for specific business needs.",
+          answer: "Our portfolio includes AI solutions, business management systems, e-commerce platforms, SaaS products, mobile applications, and corporate digital experiences.",
         },
         {
           question: "Is every featured project AI-powered?",
-          answer: "Not necessarily. Our selected work includes both AI-driven solutions and dedicated business platforms. Each case highlights the capabilities actually delivered.",
+          answer: "Not necessarily. Our selected work includes both AI-driven solutions and dedicated software platforms. Each case highlights the capabilities actually delivered.",
+        },
+        {
+          question: "Can you build a similar platform for our business?",
+          answer: "Yes. We can discuss your requirements and design a solution around your users, workflows, and existing systems.",
         },
         {
           question: "Can a solution connect to existing systems?",
@@ -243,8 +247,12 @@ export const FAQS: Record<string, Record<Lang, FaqContent>> = {
           answer: "Yes. Mention Dealplier in your message, or visit dealplier.com to learn about the product.",
         },
         {
+          question: "Can I contact EVEXA for a software project that does not require AI?",
+          answer: "Yes. Tell us about the platform, application, or business system you need. Our engineering team can assess the requirements and recommend a practical approach.",
+        },
+        {
           question: "What happens after I submit the form?",
-          answer: "Once your submission is confirmed, our team will review it and follow up through the email address you provided.",
+          answer: "Our team will review your inquiry and follow up through the email address you provided within two working days.",
         },
       ],
     },

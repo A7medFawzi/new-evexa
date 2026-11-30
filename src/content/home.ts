@@ -258,8 +258,8 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
       badgeChip: "EVEXA",
       badge: "Custom AI Solutions",
       title: ["AI built around", "how you work."],
-      intro: "We design and build AI solutions, business platforms, and digital applications around your workflows, data, and existing tools.",
-      introPhone: "AI solutions, business platforms and digital applications, built around your work.",
+      intro: "We design and integrate AI assistants, knowledge systems, and workflow automation around your data, tools, and operations — in Arabic and English.",
+      introPhone: "AI assistants, knowledge systems and workflow automation, in Arabic and English.",
       primary: { label: "Discuss Your Project", href: "/contact" },
       secondary: { label: "See Our Work", href: "#work" },
     },
@@ -326,7 +326,7 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     work: {
       badge: "Selected Work",
       title: ["From retail to legal", "and construction."],
-      body: "Explore selected AI solutions and custom business platforms, from intelligent commerce and legal workflows to HR and project operations.",
+      body: "Explore how we apply AI and engineering to real business challenges across commerce, legal services, and business operations.",
       button: { label: "Explore Our Work", href: "/portfolio" },
       projects: [
         { href: "/portfolio/albetar", label: "AI", title: "Albetar", points: ["Bilingual Product Search", "Semantic Retrieval", "AI Recommendations", "Revenue Forecasting"], tags: ["Commerce AI", "RAG"], images: WORK_IMAGES[0] },
@@ -342,7 +342,7 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
     product: {
       badge: "Our Product · AI Sales Assistant",
       title: ["Every RFQ in view.", "Every next step clear."],
-      body: "AI-assisted RFQ tracking, quotations, and follow-ups for B2B sales teams.",
+      body: "Dealplier helps B2B sales teams manage RFQs, quotations, opportunities, and follow-ups in one connected workspace, with AI-assisted workflows designed for Arabic and English.",
       button: { label: "Explore Dealplier", href: "https://www.dealplier.com/" },
       demo: { label: "Request a Demo", href: "/contact" },
       tabs: [

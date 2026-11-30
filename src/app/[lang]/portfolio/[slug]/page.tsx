@@ -14,6 +14,8 @@ import TopGlow from "@/components/ui/TopGlow";
 import { LANGS, localizeHref, type Lang } from "@/config/site";
 import { FAQS } from "@/content/faq";
 import { CASE_STUDIES, CASE_STUDY_UI, getCaseStudy } from "@/content/projects";
+import { ENGINEERING_PROJECTS, getEngineeringProject } from "@/content/engineering";
+import EngineeringProjectView from "@/components/case-study/EngineeringProjectView";
 import { breadcrumbJsonLd, jsonLdHtml } from "@/lib/structured-data";
 import { pageMetadata } from "@/lib/seo";
 
@@ -22,11 +24,27 @@ type Params = Promise<{ lang: string; slug: string }>;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return LANGS.flatMap((lang) => CASE_STUDIES.map((c) => ({ lang, slug: c.slug })));
+  // engineering projects have English pages only
+  return [
+    ...LANGS.flatMap((lang) => CASE_STUDIES.map((c) => ({ lang, slug: c.slug }))),
+    ...ENGINEERING_PROJECTS.map((p) => ({ lang: "en", slug: p.slug })),
+  ];
 }
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { lang, slug } = await params;
+  const project = getEngineeringProject(slug);
+  if (project && lang === "en") {
+    return pageMetadata({
+      lang: "en",
+      route: `/portfolio/${slug}`,
+      title: project.title,
+      description: project.description,
+      image: `/images/og/${slug}.jpg`,
+      langs: ["en"],
+      noindex: !project.verified,
+    });
+  }
   const study = getCaseStudy(slug);
   if (!study) return {};
   const copy = study.copy[lang as Lang];
@@ -50,6 +68,11 @@ function Photo({ src, alt, className, glow = false }: { src: string; alt: string
 export default async function CaseStudyPage({ params }: { params: Params }) {
   const { lang: langParam, slug } = await params;
   const lang = langParam as Lang;
+  const project = getEngineeringProject(slug);
+  if (project) {
+    if (lang !== "en") notFound();
+    return <EngineeringProjectView project={project} />;
+  }
   const study = getCaseStudy(slug);
   if (!study) notFound();
 

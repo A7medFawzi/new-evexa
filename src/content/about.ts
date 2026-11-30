@@ -26,7 +26,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         "Your AI Partner,",
         "From Idea to Everyday Use."
       ],
-      intro: "EVEXA combines AI expertise and software engineering to build assistants, automation, business platforms, and digital applications.",
+      intro: "We design, build, and integrate AI solutions around real business needs. Our engineering team brings together artificial intelligence, software development, and system integration to deliver solutions designed for everyday use. We work from Riyadh and Alexandria with clients across the Arab world.",
       button: {
         label: "Discuss Your Project",
         href: "/contact"
@@ -113,7 +113,7 @@ export const ABOUT_COPY: Record<Lang, AboutCopy> = {
         "Let’s Understand Your Work",
         "Before We Suggest Anything."
       ],
-      text: "Start with a free discovery session. We’ll understand your needs and suggest a practical first step.",
+      text: "Tell us about your business challenge or digital product idea. We'll help you define a practical starting point.",
       button: "Discuss Your Project",
       href: "/contact"
     }

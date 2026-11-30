@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PAGE_SEO } from "@/content/seo";
 import { pageMetadata } from "@/lib/seo";
 import ApproachSection from "@/components/about/ApproachSection";
+import AboutEngineering from "@/components/about/AboutEngineering";
 import CapabilitiesSection from "@/components/about/CapabilitiesSection";
 import BottomBlur from "@/components/layout/BottomBlur";
 import CustomCursor from "@/components/motion/CustomCursor";
@@ -45,6 +46,8 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
       </PageHero>
       <ApproachSection lang={lang} content={copy.approach} />
       <CapabilitiesSection lang={lang} content={copy.capabilities} />
+      {/* English only until Arabic copy is approved */}
+      {lang === "en" && <AboutEngineering />}
       <FaqSection content={FAQS.about[lang]} badgeLabel={copy.faqBadge} tight />
       <CtaSection content={{ ...copy.cta, href: localizeHref(copy.cta.href, lang) }} />
       <BottomBlur />

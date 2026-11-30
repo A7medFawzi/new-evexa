@@ -1,6 +1,6 @@
 /*
  * Site footer.
- * Desktop (>= 1200px): [brand] … [explore] [product / software house] [contact]
+ * Desktop (>= 1200px): [brand] … [explore] [product / engineering capabilities] [contact]
  * Tablet (810–1199px): brand on top, the three columns in a row below.
  * Phone (<= 809px):    everything stacked.
  */
@@ -157,7 +157,7 @@
   list-style: none;
 }
 
-/* product & software house */
+/* product & engineering capabilities */
 
 .ventures {
   margin-inline-start: 40px;

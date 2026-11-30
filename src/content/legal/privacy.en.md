@@ -1,11 +1,11 @@
 ---
 title: Privacy Policy
-effectiveDate: Effective Date: January 1, 2026
+effectiveDate: Effective Date: January 1, 2026 · Last Updated: November 30, 2026
 ---
 
 ## 1. About EVEXA and Scope
 
-EVEXA is an artificial intelligence agency and technology studio providing custom AI solutions, specialized enterprise operations platforms, and strategic digital engineering services. This Privacy Policy outlines how EVEXA (“we”, “our”, or “us”) handles personal data collected through our corporate website ([evexa.tech](https://evexa.tech)) and our prospective client inquiry channels.
+EVEXA is a technology company specializing in custom artificial intelligence solutions, supported by capabilities in software engineering, business platforms, and digital application development. This Privacy Policy explains how EVEXA handles personal data collected through its corporate website ([evexa.tech](https://evexa.tech)) and prospective client inquiry channels.
 
 **Scope and Product Separation:** This policy applies exclusively to the EVEXA corporate website and its direct lead-qualification and contact processes. It does **not** apply to:
 
@@ -26,7 +26,7 @@ When you submit an inquiry through our B2B Contact Form or correspond with us vi
 - **Company Name:** To understand the organization you represent and its operational context.
 - **Work Email Address:** To reply to your inquiry, deliver proposals, and schedule technical consultations.
 - **Country (Optional):** To understand your geographic region and applicable timezone.
-- **Area of Interest (Optional):** Your selected area of focus (such as Custom AI Solutions, Knowledge Search & RAG, Document Intelligence, or Workflow Automation).
+- **Area of Interest (Optional):** Your selected project or service category, which may include AI solutions, workflow automation, business platforms, e-commerce, web and mobile applications, SaaS development, or other business technology inquiries.
 - **Project Message:** Specific project descriptions, operational challenges, or technical goals you share with our team.
 
 ### B. Technical and Operational Information Collected Automatically

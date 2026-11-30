@@ -36,7 +36,7 @@ export const PORTFOLIO_COPY: Record<Lang, PortfolioCopy> = {
       badgeChip: "EVEXA",
       badge: "BROWSE OUR WORK",
       title: ["Selected Work.", "Built for Real Needs."],
-      intro: "A selection of intelligent solutions and custom software platforms designed around real workflows and operational needs.",
+      intro: "Explore a selection of AI solutions, business platforms, software products, and digital experiences developed around real business needs.",
       button: { label: "Discuss Your Project", href: "/contact" },
     },
     projects: [

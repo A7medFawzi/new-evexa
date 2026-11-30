@@ -11,10 +11,10 @@ export function absoluteUrl(path: string): string {
 }
 
 /** hreflang map for a route (without language prefix), x-default -> English. */
-export function languageAlternates(route: string): Record<string, string> {
+export function languageAlternates(route: string, langs: readonly Lang[] = LANGS): Record<string, string> {
   const languages: Record<string, string> = {};
-  for (const lang of LANGS) languages[lang] = localizeHref(route, lang);
-  languages["x-default"] = localizeHref(route, DEFAULT_LANG);
+  for (const lang of langs) languages[lang] = localizeHref(route, lang);
+  languages["x-default"] = localizeHref(route, langs.includes(DEFAULT_LANG) ? DEFAULT_LANG : langs[0]);
   return languages;
 }
 
@@ -31,6 +31,8 @@ export function pageMetadata({
   description,
   absoluteTitle = false,
   image,
+  langs = LANGS,
+  noindex = false,
 }: {
   lang: Lang;
   route: string;
@@ -39,6 +41,10 @@ export function pageMetadata({
   absoluteTitle?: boolean;
   /** 1200x630 share image for this page (defaults to the site image) */
   image?: string;
+  /** languages this page exists in (hreflang); defaults to all */
+  langs?: readonly Lang[];
+  /** keep the page out of search results */
+  noindex?: boolean;
 }): Metadata {
   const url = localizeHref(route, lang);
   const fullTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
@@ -46,7 +52,8 @@ export function pageMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: { canonical: url, languages: languageAlternates(route) },
+    alternates: { canonical: url, languages: languageAlternates(route, langs) },
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
@@ -54,7 +61,7 @@ export function pageMetadata({
       title: fullTitle,
       description,
       locale: OG_LOCALE[lang],
-      alternateLocale: LANGS.filter((l) => l !== lang).map((l) => OG_LOCALE[l]),
+      alternateLocale: langs.filter((l) => l !== lang).map((l) => OG_LOCALE[l]),
       images: [shareImage],
     },
     twitter: {

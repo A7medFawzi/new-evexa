@@ -1,0 +1,22 @@
+.section {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 100px 80px 20px;
+}
+
+@media (max-width: 1199px) {
+  .section {
+    padding: 90px 50px 10px;
+  }
+}
+
+@media (max-width: 809px) {
+  .section {
+    padding: 70px 16px 0;
+  }
+}

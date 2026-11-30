@@ -8,6 +8,7 @@ import { ABOUT_COPY } from "@/content/about";
 import { FAQS } from "@/content/faq";
 import { OFFICES } from "@/content/offices";
 import { CASE_STUDIES } from "@/content/projects";
+import { ENGINEERING_PROJECTS } from "@/content/engineering";
 import { SITE_SEO } from "@/content/seo";
 
 export const dynamic = "force-static";
@@ -20,6 +21,9 @@ export function GET() {
     const facts = e.facts.map((f) => `${f.label}: ${f.value}`).join("; ");
     return `- [${e.name}](${SITE_URL}/en/portfolio/${c.slug}): ${e.intro} (${facts})`;
   }).join("\n");
+  const engineering = ENGINEERING_PROJECTS.filter((p) => p.verified)
+    .map((p) => `- [${p.title}](${SITE_URL}/en/portfolio/${p.slug}): ${p.description}`)
+    .join("\n");
   const offices = OFFICES.map((o) => `- ${o.copy.en.city}, ${o.copy.en.country}: ${o.copy.en.address.replace(/\n/g, " ")}`).join("\n");
   const faq = FAQS.about.en.items.map((i) => `- ${i.question} ${i.answer}`).join("\n");
 
@@ -34,6 +38,9 @@ ${capabilities}
 
 ## Selected projects
 ${projects}
+
+## Engineering work
+${engineering}
 
 ## Offices
 ${offices}
