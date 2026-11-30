@@ -56,6 +56,12 @@ export interface HomeServicesCopy {
   tags: string[];
 }
 
+export interface HomeTrustCopy {
+  badge: string;
+  title: [string, string];
+  body: string;
+}
+
 export interface HomeWorkCopy {
   badge: string;
   title: [string, string];
@@ -105,6 +111,8 @@ export interface HomeCopy {
   features: HomeFeaturesCopy;
   services: HomeServicesCopy;
   work: HomeWorkCopy;
+  /** "Trusted by" section: headline and the client & partner logo wall */
+  trust: HomeTrustCopy;
   product: HomeProductCopy;
   /** "Why EVEXA" — same layout as the about page's approach section */
   why: AboutCopy["approach"];
@@ -185,6 +193,37 @@ export const INTEGRATION_LOGOS: ReadonlyArray<{ src: string; name: string }> = [
 export const CONNECTED_TOOLS = ["openai", "claude-ai", "google-gemini", "microsoft-azure", "aws", "google-cloud"].map(
   (name) => `/images/tools/mono/${name}.webp`,
 );
+
+/**
+ * Logo wall under the "Trusted by" card: companies we built for (rows 1-2)
+ * and the institutions and development partners we worked with (row 3).
+ */
+export const TRUST_LOGOS: ReadonlyArray<ReadonlyArray<{ src: string; alt: string; width: number; height: number }>> = [
+  [
+    { src: "/images/clients/al-owaydan.webp", alt: "Abdulilah Essa Al-Owaydan Co.", width: 259, height: 96 },
+    { src: "/images/clients/eslah-services.webp", alt: "Eslah Maintenance Services", width: 342, height: 96 },
+    { src: "/images/clients/enfty.webp", alt: "Enfty", width: 176, height: 96 },
+    { src: "/images/clients/eiffel-tower.webp", alt: "Eiffel Tower Electronics", width: 360, height: 96 },
+    { src: "/images/clients/brainbots.webp", alt: "Brain Bots", width: 247, height: 96 },
+    { src: "/images/clients/samaa-al-riyadh.webp", alt: "Samaa Al Riyadh", width: 340, height: 96 },
+  ],
+  [
+    { src: "/images/clients/bin-dalama.webp", alt: "Bin Delamah Contracting Co.", width: 203, height: 96 },
+    { src: "/images/clients/albetar-store.webp", alt: "Albetar Store", width: 225, height: 96 },
+    { src: "/images/clients/zirkona-lab.webp", alt: "Zirkona Lab", width: 274, height: 96 },
+    { src: "/images/clients/multi-forms.webp", alt: "Multiforms Advanced", width: 410, height: 96 },
+    { src: "/images/clients/welo.webp", alt: "Welo", width: 336, height: 96 },
+  ],
+  [
+    { src: "/images/clients/bibliotheca-alexandrina.webp", alt: "Bibliotheca Alexandrina", width: 228, height: 96 },
+    { src: "/images/clients/united-nations.webp", alt: "United Nations", width: 314, height: 96 },
+    { src: "/images/clients/ai-industry-alliance.webp", alt: "AI Industry Alliance", width: 213, height: 96 },
+    { src: "/images/clients/uk-international-development.webp", alt: "UK International Development", width: 358, height: 96 },
+    { src: "/images/clients/alexandria-university.webp", alt: "Alexandria University", width: 215, height: 96 },
+    { src: "/images/clients/kafrelsheikh-university.webp", alt: "Kafrelsheikh University", width: 110, height: 96 },
+    { src: "/images/clients/ministry-youth-sports.webp", alt: "Ministry of Youth and Sports", width: 328, height: 96 },
+  ],
+];
 
 /**
  * Selected client and partner logos in the strip under the hero (from
@@ -272,6 +311,11 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
         { href: "/portfolio/mohami-smart", label: "LEGAL", title: "Mohami Smart", points: ["AI Legal Assistant", "Document Analysis", "Legal Drafting", "Case Management"], tags: ["LegalTech", "AI Workflows"], images: WORK_IMAGES[1] },
         { href: "/portfolio/business-operations", label: "OPS", title: "Bin Delamah", points: ["HR Workflows", "Project Operations", "Smart Reports & Alerts", "Role-Based Access"], tags: ["HRMS", "PMS"], images: WORK_IMAGES[2] },
       ],
+    },
+    trust: {
+      badge: "Clients & Partners",
+      title: ["50+ projects for clients", "across the region."],
+      body: "Including 15+ AI solutions, built with companies, institutions and development partners across Saudi Arabia, Egypt and the Arab world.",
     },
     product: {
       badge: "Our Product · AI Sales Assistant",
@@ -397,6 +441,11 @@ export const HOME_COPY: Record<Lang, HomeCopy> = {
         { href: "/portfolio/mohami-smart", label: "قانوني", title: "Mohami Smart", points: ["مساعد قانوني ذكي", "تحليل المستندات", "إعداد صيغ قانونية", "إدارة القضايا"], tags: ["تقنية قانونية", "إجراءات ذكية"], images: WORK_IMAGES[1] },
         { href: "/portfolio/business-operations", label: "تشغيل", title: "Bin Delamah", points: ["إجراءات الموارد البشرية", "العمليات والمشاريع", "تقارير وتنبيهات ذكية", "صلاحيات حسب الدور"], tags: ["HRMS", "PMS"], images: WORK_IMAGES[2] },
       ],
+    },
+    trust: {
+      badge: "عملاؤنا وشركاؤنا",
+      title: ["أكثر من 50 مشروعًا", "لعملاء في المنطقة."],
+      body: "منها أكثر من 15 حل ذكاء اصطناعي، نفّذناها مع شركات ومؤسسات وجهات تنموية في السعودية ومصر والوطن العربي.",
     },
     product: {
       badge: "منتجنا · مساعد مبيعات بالذكاء الاصطناعي",
