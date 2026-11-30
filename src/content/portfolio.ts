@@ -36,7 +36,7 @@ export const PORTFOLIO_COPY: Record<Lang, PortfolioCopy> = {
       badgeChip: "EVEXA",
       badge: "BROWSE OUR WORK",
       title: ["Selected Work.", "Built for Real Needs."],
-      intro: "A selection of AI solutions and business platforms designed around real workflows and operational needs.",
+      intro: "A selection of intelligent solutions and custom software platforms designed around real workflows and operational needs.",
       button: { label: "Discuss Your Project", href: "/contact" },
     },
     projects: [
@@ -58,7 +58,7 @@ export const PORTFOLIO_COPY: Record<Lang, PortfolioCopy> = {
       badgeChip: "EVEXA",
       badge: "تصفّح أعمالنا",
       title: ["أعمال مختارة.", "صُممت لاحتياجات حقيقية."],
-      intro: "نماذج من حلول الذكاء الاصطناعي وأنظمة الأعمال المصممة لتلبية احتياجات تشغيلية محددة.",
+      intro: "نماذج مختارة من الحلول الذكية والمنصات البرمجية المخصصة، المصممة حول إجراءات عمل واحتياجات تشغيلية حقيقية.",
       button: { label: "ناقش مشروعك", href: "/contact" },
     },
     projects: [
