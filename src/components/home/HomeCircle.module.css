@@ -229,3 +229,15 @@
     max-width: none;
   }
 }
+
+/* Arabic copy can run to two title lines: let the text block keep its
+   full height instead of being clipped inside the fixed-height content */
+:global([dir="rtl"]) .text {
+  flex-shrink: 0;
+}
+
+@media (max-width: 809px) {
+  :global([dir="rtl"]) .content {
+    height: auto;
+  }
+}

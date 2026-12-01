@@ -85,21 +85,17 @@ export default function SiteFooter({ lang, dict }: { lang: Lang; dict: Dictionar
               <p className={styles.ventureText}>{t.productDescription}</p>
             </div>
 
-            {/* English only until Arabic copy is approved */}
-            {lang === "en" && (
-              <>
-                <h4 className={`${styles.heading} ${styles.secondHeading}`}>{ENGINEERING_FOOTER.title}</h4>
-                <ul className={styles.linkList}>
-                  {ENGINEERING_FOOTER.links.map((link) => (
-                    <li key={link.filter}>
-                      <HoverLink href={`${to("/portfolio")}?filter=${link.filter}#engineering-work`} restOpacity={0.8}>
-                        {link.label}
-                      </HoverLink>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
+            {/* the filtered Engineering Work grid is on the English portfolio page for now */}
+            <h4 className={`${styles.heading} ${styles.secondHeading}`}>{ENGINEERING_FOOTER[lang].title}</h4>
+            <ul className={styles.linkList}>
+              {ENGINEERING_FOOTER[lang].links.map((link) => (
+                <li key={link.filter}>
+                  <HoverLink href={`/en/portfolio?filter=${link.filter}#engineering-work`} restOpacity={0.8}>
+                    {link.label}
+                  </HoverLink>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* contact */}

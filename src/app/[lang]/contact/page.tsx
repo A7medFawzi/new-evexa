@@ -43,7 +43,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
       <FaqSection content={FAQS.contact[lang]} badgeLabel={copy.faqBadge} />
       <CtaSection content={{ ...copy.cta, href: FORM_ANCHOR }} />
       <BottomBlur />
-      <CustomCursor />
+      <CustomCursor label={lang === "ar" ? "استكشف الآن" : undefined} />
     </main>
   );
 }

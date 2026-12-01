@@ -161,3 +161,18 @@
     transition: none;
   }
 }
+
+:global([dir="rtl"]) .view svg {
+  transform: scaleX(-1);
+}
+
+:global(html[lang="ar"]) .eyebrow,
+:global(html[lang="ar"]) .workTitle,
+:global(html[lang="ar"]) .workBody,
+:global(html[lang="ar"]) .name,
+:global(html[lang="ar"]) .text,
+:global(html[lang="ar"]) .tags span,
+:global(html[lang="ar"]) .view {
+  font-family: var(--font-alexandria), "DM Sans", sans-serif;
+  letter-spacing: 0;
+}
