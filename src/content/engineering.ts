@@ -57,6 +57,8 @@ export interface EngineeringProject {
   verified: boolean;
   /** homepage "Selected Engineering Work" card, when featured there */
   home?: { title: string; description: string; tags: string[] };
+  /** Arabic homepage card (approved Arabic copy) */
+  homeAr?: { title: string; description: string; tags: string[] };
 }
 
 const img = (slug: string, file: string, alt: string, portrait = false): EngineeringImage => ({
@@ -145,6 +147,7 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
         "A connected B2B commerce ecosystem for pharmacies and wholesale buyers, combining web and mobile ordering with centralized business operations.",
       tags: ["B2B Commerce", "Business Platform", "Mobile Apps"],
     },
+    homeAr: { title: "Mr Price — منصة تجارة بين الشركات", description: "منظومة تجارة متكاملة تخدم الصيدليات ومشتري الجملة، وتجمع بين الطلب عبر الويب والجوال والإدارة المركزية للعمليات التجارية.", tags: ["التجارة بين الشركات", "منصة أعمال", "تطبيقات الجوال"] },
   },
   {
     slug: "sugarforms",
@@ -179,6 +182,7 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
       description: "A SaaS platform that enables developers to visually build, validate, publish, and export production-ready forms.",
       tags: ["SaaS", "Developer Tools", "Cloud Platform"],
     },
+    homeAr: { title: "SugarForms — منصة برمجية سحابية", description: "منصة تتيح للمطوّرين إنشاء النماذج بصريًا والتحقق من بياناتها ونشرها وتصدير الأكواد الجاهزة للاستخدام.", tags: ["SaaS", "أدوات المطوّرين", "منصة سحابية"] },
   },
   {
     slug: "multiforms-advanced",
@@ -209,6 +213,7 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
         "A corporate website presenting the engineering capabilities, services, and projects of a glass façade and aluminum engineering company.",
       tags: ["Corporate Website", "Engineering", "B2B"],
     },
+    homeAr: { title: "Multiforms Advanced — تجربة رقمية للشركات", description: "موقع إلكتروني يعرض الخدمات والمشاريع والقدرات الهندسية لشركة متخصصة في الواجهات الزجاجية وأنظمة الألمنيوم.", tags: ["موقع شركة", "الهندسة", "قطاع الأعمال"] },
   },
   {
     slug: "reefiya",
@@ -245,6 +250,7 @@ export const ENGINEERING_PROJECTS: EngineeringProject[] = [
         "A digital experience for an Egyptian produce exporter, presenting product specifications, export capabilities, and international buyer inquiries.",
       tags: ["Corporate Website", "International Trade", "B2B"],
     },
+    homeAr: { title: "REEFIYA — موقع للتصدير الدولي", description: "تجربة رقمية لشركة مصرية متخصصة في تصدير المنتجات الزراعية، تعرض مواصفات المنتجات وإمكانات التصدير وتسهّل تواصل المشترين الدوليين.", tags: ["موقع شركة", "التجارة الدولية", "قطاع الأعمال"] },
   },
   {
     slug: "al-owaydan",
@@ -328,25 +334,46 @@ export const HOME_ENGINEERING = ["mr-price", "sugarforms", "multiforms-advanced"
   (slug) => ENGINEERING_PROJECTS.find((p) => p.slug === slug)!,
 );
 
-/** Homepage "Engineering Capabilities" section (English only). */
+/** Homepage "Engineering Capabilities" section. */
 export const ENGINEERING_HOME = {
-  badge: "ENGINEERING CAPABILITIES",
-  title: ["Strong engineering.", "Complete solutions."] as [string, string],
-  body: "Our engineering team builds the business platforms, digital products, and applications that power modern operations — independently or enhanced with AI.",
-  cards: [
-    { icon: "platform", title: "Business Platforms", text: "Custom systems for managing operations, customers, teams, and internal workflows." },
-    { icon: "commerce", title: "E-commerce Solutions", text: "Connected commerce platforms that bring together ordering, catalogs, customer accounts, and business administration." },
-    { icon: "devices", title: "Web & Mobile Applications", text: "Web platforms, mobile applications, and digital experiences designed around real users and business needs." },
-    { icon: "cloud", title: "SaaS Products", text: "Cloud-based software products, scalable architectures, subscription workflows, and connected services." },
-  ],
-  work: {
-    badge: "SELECTED ENGINEERING WORK",
-    title: "Experience beyond the AI layer.",
-    body: "A selection of platforms, applications, and digital experiences developed by our team.",
-    cta: "View Project",
+  en: {
+    badge: "ENGINEERING CAPABILITIES",
+    title: ["Strong engineering.", "Complete solutions."] as [string, string],
+    body: "Our engineering team builds the business platforms, digital products, and applications that power modern operations — independently or enhanced with AI.",
+    cards: [
+      { icon: "platform", title: "Business Platforms", text: "Custom systems for managing operations, customers, teams, and internal workflows." },
+      { icon: "commerce", title: "E-commerce Solutions", text: "Connected commerce platforms that bring together ordering, catalogs, customer accounts, and business administration." },
+      { icon: "devices", title: "Web & Mobile Applications", text: "Web platforms, mobile applications, and digital experiences designed around real users and business needs." },
+      { icon: "cloud", title: "SaaS Products", text: "Cloud-based software products, scalable architectures, subscription workflows, and connected services." },
+    ],
+    work: {
+      badge: "SELECTED ENGINEERING WORK",
+      title: "Experience beyond the AI layer.",
+      body: "A selection of platforms, applications, and digital experiences developed by our team.",
+      cta: "View Project",
+    },
+    button: { label: "Explore Our Engineering Work", href: "/portfolio#engineering-work" },
   },
-  button: { label: "Explore Our Engineering Work", href: "/portfolio#engineering-work" },
-} as const;
+  ar: {
+    badge: "قدراتنا الهندسية",
+    title: ["هندسة متينة.", "حلول متكاملة."] as [string, string],
+    body: "نمتلك الخبرة الهندسية لتطوير منصات الأعمال والمنتجات الرقمية والتطبيقات، سواء كانت حلولًا برمجية مستقلة أو مدعومة بالذكاء الاصطناعي.",
+    cards: [
+      { icon: "platform", title: "منصات إدارة الأعمال", text: "أنظمة مخصصة لإدارة العمليات والعملاء والفرق وإجراءات العمل الداخلية." },
+      { icon: "commerce", title: "حلول التجارة الإلكترونية", text: "منصات تجارة إلكترونية متكاملة تجمع بين إدارة المنتجات والطلبات وحسابات العملاء والعمليات الإدارية." },
+      { icon: "devices", title: "تطبيقات الويب والجوال", text: "منصات وتطبيقات وتجارب رقمية مصمّمة حول احتياجات المستخدمين والأعمال." },
+      { icon: "cloud", title: "المنتجات البرمجية السحابية (SaaS)", text: "منتجات برمجية سحابية قابلة للتوسع، تدعم إدارة الاشتراكات والتكامل مع الخدمات المختلفة." },
+    ],
+    work: {
+      badge: "من أعمالنا الهندسية",
+      title: "خبرات هندسية تتجاوز الذكاء الاصطناعي.",
+      body: "نماذج من المنصات والتطبيقات والتجارب الرقمية التي طوّرها فريقنا في قطاعات مختلفة.",
+      cta: "عرض المشروع",
+    },
+    // project pages and the Engineering Work grid are English-only for now
+    button: { label: "استكشف أعمالنا الهندسية", href: "/en/portfolio#engineering-work" },
+  },
+};
 
 /** Our Work page, Section B (English only). */
 export const ENGINEERING_WORK_COPY = {
@@ -365,13 +392,24 @@ export const ENGINEERING_ABOUT = {
   button: { label: "Explore Our Engineering Work", href: "/portfolio#engineering-work" },
 } as const;
 
-/** Footer "Engineering Capabilities" links (English only): each opens Our Work filtered to that category. */
+/** Footer "Engineering Capabilities" links: each opens Our Work filtered to that category. */
 export const ENGINEERING_FOOTER = {
-  title: "Engineering Capabilities",
-  links: [
-    { label: "Business Platforms", filter: "business-platforms" },
-    { label: "E-commerce Solutions", filter: "ecommerce" },
-    { label: "Web & Mobile Applications", filter: "web-mobile" },
-    { label: "SaaS Products", filter: "saas" },
-  ] as { label: string; filter: EngineeringFilter }[],
+  en: {
+    title: "Engineering Capabilities",
+    links: [
+      { label: "Business Platforms", filter: "business-platforms" },
+      { label: "E-commerce Solutions", filter: "ecommerce" },
+      { label: "Web & Mobile Applications", filter: "web-mobile" },
+      { label: "SaaS Products", filter: "saas" },
+    ] as { label: string; filter: EngineeringFilter }[],
+  },
+  ar: {
+    title: "قدراتنا الهندسية",
+    links: [
+      { label: "منصات إدارة الأعمال", filter: "business-platforms" },
+      { label: "حلول التجارة الإلكترونية", filter: "ecommerce" },
+      { label: "تطبيقات الويب والجوال", filter: "web-mobile" },
+      { label: "المنتجات البرمجية السحابية (SaaS)", filter: "saas" },
+    ] as { label: string; filter: EngineeringFilter }[],
+  },
 };

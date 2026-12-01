@@ -128,7 +128,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
       <FaqSection content={FAQS[study.faqKey][lang]} badgeLabel={ui.faqBadge} roomy />
       <CtaSection content={{ ...copy.cta, href: localizeHref(copy.cta.href, lang) }} />
       <BottomBlur />
-      <CustomCursor />
+      <CustomCursor label={lang === "ar" ? "استكشف الآن" : undefined} />
     </main>
   );
 }

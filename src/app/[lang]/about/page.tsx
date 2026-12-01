@@ -51,7 +51,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
       <FaqSection content={FAQS.about[lang]} badgeLabel={copy.faqBadge} tight />
       <CtaSection content={{ ...copy.cta, href: localizeHref(copy.cta.href, lang) }} />
       <BottomBlur />
-      <CustomCursor />
+      <CustomCursor label={lang === "ar" ? "استكشف الآن" : undefined} />
     </main>
   );
 }
